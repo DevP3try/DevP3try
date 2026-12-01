@@ -16,7 +16,11 @@
 
 <!--START_SECTION:waka-->
 
-```txt
+```rust
+From: 30 November 2026 - To: 01 December 2026
+
+Total Time: 0 secs
+
 No activity tracked
 ```
 
