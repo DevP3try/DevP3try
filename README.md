@@ -1,26 +1,22 @@
-### Olá, eu sou o Anderson 👋
+<div align="center">
 
-Estudante de **Ciência da Computação** com interesse em desenvolvimento de software, estrutura de dados, automação e arquitetura de sistemas.
+# Hi there, I'm Anderson Petry 👋
 
-- 💻 **Foco atual:** Desenvolvimento backend, resolução de problemas algorítmicos e ferramentas de automação.
-- 🎯 **Objetivo:** Buscando oportunidades de estágio ou posição júnior em Desenvolvimento de Software.
-- 🔗 **Links:** [LinkedIn](https://www.linkedin.com/in/anderson_petry) • [LeetCode](https://leetcode.com/u/DevP3try/)
+**Computer Science Student • Software Developer • Systems & Automation**
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seu-usuario)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/DevP3try/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devp3try@gmail.com)
 
-### 🛠️ Stack Principal
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,cs,c,sqlite,postgres,linux,git" />
-  </a>
-</p>
+</div>
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 🧑‍💻 Quick Profile
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevP3try&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevP3try&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+```yaml
+role: "Software Developer & IT Systems"
+education: "B.Sc. in Computer Science @ UNIP"
+location: "São Paulo, Brazil 🇧🇷"
+focus: ["Backend Development", "Algorithms & Data Structures", "Workflow Automation", "Linux Environments"]
+languages_spoken: ["Portuguese (Native)", "English (Professional Working)"]
