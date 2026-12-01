@@ -12,6 +12,11 @@
 <div align="center">
 <img src="chart-month.svg" width="70%"/>
 </div>
+
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
 ---
 
 ### 🧑‍💻 Quick Profile
