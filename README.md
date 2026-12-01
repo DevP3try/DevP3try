@@ -9,7 +9,9 @@
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devp3try@gmail.com)
 
 </div>
-
+<div align="center">
+  <img src="https://raw.githubusercontent.com/DevP3try/DevP3try/output/github-candles.svg" alt="GitHub Candles" />
+</div>
 ---
 
 ### 🧑‍💻 Quick Profile
