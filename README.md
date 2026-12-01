@@ -60,10 +60,17 @@ Descomente e preencha com 2 a 4 projetos reais do seu GitHub (isso é o que mais
 | **Nome do Projeto 3** | Ex: Sistema em C#/C com foco em performance ou estrutura de dados | `C#` `Git` | [Repo](https://github.com/DevP3try/repo-3) |
 -->
 
-### 📊 GitHub Activity &amp; Consistency
+### 📊 Metrics, Algorithms &amp; Consistency
 
 <p align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=DevP3try&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="https://leetcode.com/u/DevP3try/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcode-stats-six.vercel.app/DevP3try?theme=light" />
+      <img height="165" src="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark" alt="LeetCode Stats" />
+    </picture>
+  </a>
 </p>
 
 <p align="center">
