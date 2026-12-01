@@ -14,5 +14,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: prsdx/github-pet@v1
         with:
-          username: your-username        # change me
-          timezone-offset-minutes: "330" # your UTC offset in minutes
+          username: DevP3try
+          timezone-offset-minutes: "-180" # UTC-3 (São Paulo)
