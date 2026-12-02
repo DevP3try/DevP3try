@@ -32,7 +32,7 @@ Computer Science undergraduate at **UNIP** focused on **Backend Development**, *
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,cs,c,postgres,sqlite,linux,windows,git,githubactions,vscode,idea" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=python,java,cs,c,postgres,sqlite,linux,windows,git,githubactions,vscode," alt="Tech Stack" />
   </a>
 </p>
 
@@ -42,7 +42,7 @@ Computer Science undergraduate at **UNIP** focused on **Backend Development**, *
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
 | **Systems &amp; DevOps** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | **Core Engineering** | Algorithms &amp; Data Structures • Object-Oriented Programming • Workflow Automation • CLI Tooling |
-| **IDEs &amp; Tools** | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) |
+| **IDEs &amp; Tools** | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
