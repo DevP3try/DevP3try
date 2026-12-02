@@ -94,13 +94,15 @@ Descomente e preencha com 2 a 4 projetos reais do seu GitHub (isso é o que mais
 <summary>⏱️ Weekly Coding Activity (WakaTime)</summary>
 
 <!--START_SECTION:waka-->
+
 ```rust
-From: 30 November 2026 - To: 01 December 2026
+From: 14 November 2026 - To: 02 December 2026
 
-Total Time: 0 secs
+Total Time: 2 hrs 19 mins
 
-No activity tracked
+Other         2 hrs 40 mins         >>>>>>>>>>>>>------------   53.52 %
 ```
+
 <!--END_SECTION:waka-->
 
 </details>
