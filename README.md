@@ -1,24 +1,21 @@
-<h1 align="center">Anderson Petry</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Backend &amp; Systems Developer • Computer Science @ UNIP • São Paulo, Brazil 🇧🇷</strong>
-</p>
+  <img src="assets/banner.svg" width="100%" alt="Anderson Petry Banner" />
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1400&color=7AA2F7&center=true&vCenter=true&width=580&lines=Backend+Development+%26+API+Architecture;Algorithms%2C+Data+Structures+%26+Problem+Solving;Workflow+Automation+%26+Linux+Environments" alt="Typing SVG" />
-  </a>
-</p>
+  <br />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-2EA043?style=for-the-badge" alt="Open to Opportunities" />
   <!-- TODO: Substitua 'seu-usuario' pelo seu handle real do LinkedIn -->
-  <a href="https://www.linkedin.com/in/seu-usuario"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/DevP3try/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-  <a href="mailto:devp3try@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+  <a href="https://www.linkedin.com/in/seu-usuario">
+    <img src="https://img.shields.io/badge/LinkedIn-181512?style=for-the-badge&logo=linkedin&logoColor=D4B974" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/DevP3try/">
+    <img src="https://img.shields.io/badge/LeetCode-181512?style=for-the-badge&logo=leetcode&logoColor=D4B974" alt="LeetCode" />
+  </a>
+  <a href="mailto:devp3try@gmail.com">
+    <img src="https://img.shields.io/badge/Email-181512?style=for-the-badge&logo=gmail&logoColor=D4B974" alt="Email" />
+  </a>
 
----
+</div>
 
 ### 👨‍💻 About Me
 
@@ -49,6 +46,17 @@ Computer Science undergraduate at **UNIP** focused on **Backend Development**, *
 
 ---
 
+
+### 🚀 Featured Projects (Preencha com seus projetos reais!)
+<!-- Substitua os nomes abaixo e descomente links conforme necessário -->
+
+| Project | Description & Impact | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **API REST + Auth** | API RESTful Python/FastAPI com PostgreSQL, auth JWT, Docker & GitHub Actions CI/CD. Reduziu deployment de 15min para 2min. | `Python` `FastAPI` `PostgreSQL` | [Repo](https://github.com/DevP3try/fastapi-auth) |\
+| **CLI Logs Processor** | Script Bash/C++ para parsear logs e gerar reports automáticos (usa regex, pipes & grep). Execução 40% mais rápida que alternativa. | `Bash` `C++` `Linux` | [Repo](https://github.com/DevP3try/log-cli) |\
+| **Inventory C# App** | Sistema desktop .NET WinForms para gestão de estoque com Entity Framework e SQL Server. Suporta CRUD completo + filtros. | `C#` `Entity Framework` `WinForms` | [Repo](https://github.com/DevP3try/inventory-app) |\
+
+*👉 **Dica:** Recrutadores escaneiam este bloco! Inclua impacto mensurável e link ao repo.*
 <!--
 ### 🚀 Featured Projects
 Descomente e preencha com 2 a 4 projetos reais do seu GitHub (isso é o que mais pesa para recrutadores!):
@@ -59,6 +67,11 @@ Descomente e preencha com 2 a 4 projetos reais do seu GitHub (isso é o que mais
 | **Nome do Projeto 2** | Ex: Script/ferramenta CLI para automatizar X reduzindo tempo manual | `Java` `SQLite` `Linux` | [Repo](https://github.com/DevP3try/repo-2) |
 | **Nome do Projeto 3** | Ex: Sistema em C#/C com foco em performance ou estrutura de dados | `C#` `Git` | [Repo](https://github.com/DevP3try/repo-3) |
 -->
+
+
+---
+
+
 
 ### 📊 Metrics, Algorithms &amp; Consistency
 
