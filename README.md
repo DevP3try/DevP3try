@@ -76,6 +76,27 @@
 
 <br />
 
+### `❯ SHIPPED_BUILDS // Featured Repositories`
+
+<p align="center">
+  <a href="https://github.com/DevP3try">
+    <img src="assets/card-ai-cluster.svg" width="49.3%" alt="Local AI Cluster" />
+  </a>
+  <a href="https://github.com/DevP3try">
+    <img src="assets/card-sql-dao.svg" width="49.3%" alt="SQL & DAO Core" />
+  </a>
+</p>
+
+<details>
+  <summary><b>Explore more projects, utilities &amp; technical takeaways</b></summary>
+  <a href="https://github.com/DevP3try">
+    <img src="assets/compact-dns-switcher.svg" width="100%" alt="App-Scoped DNS Switcher" />
+  </a>
+  <a href="https://github.com/DevP3try">
+    <img src="assets/compact-sort-benchmark.svg" width="100%" alt="Sorting Algorithms Benchmark" />
+  </a>
+</details>
+
 <div align="center">
 
   <h4><code>❯ CORE_TOOLKIT // Stack, OS &amp; All-Time Telemetry</code></h4>
@@ -99,27 +120,6 @@
 
 </div>
 
-### `❯ SHIPPED_BUILDS // Featured Repositories`
-
-<p align="center">
-  <a href="https://github.com/DevP3try">
-    <img src="assets/card-ai-cluster.svg" width="49.3%" alt="Local AI Cluster" />
-  </a>
-  <a href="https://github.com/DevP3try">
-    <img src="assets/card-sql-dao.svg" width="49.3%" alt="SQL & DAO Core" />
-  </a>
-</p>
-
-<details>
-  <summary><b>Explore more projects, utilities &amp; technical takeaways</b></summary>
-  <a href="https://github.com/DevP3try">
-    <img src="assets/compact-dns-switcher.svg" width="100%" alt="App-Scoped DNS Switcher" />
-  </a>
-  <a href="https://github.com/DevP3try">
-    <img src="assets/compact-sort-benchmark.svg" width="100%" alt="Sorting Algorithms Benchmark" />
-  </a>
-</details>
-
 ---
 
 <p>
@@ -136,7 +136,7 @@
 
 <!--END_SECTION:active_project-->
 
-<br />
+
 
 #### <code>❯ WAKATIME // Last 7 Days</code>
 
@@ -160,5 +160,5 @@ Other         2 hrs 40 mins         >>>>>>>>>>>>>------------   52.36 %
 </p>
 
 <div align="center">
-  <img src="chart-month.svg" width="100%" alt="Monthly Contribution Candles" />
+  <img src="chart-daily.svg" width="100%" alt="Monthly Contribution Candles" />
 </div>
