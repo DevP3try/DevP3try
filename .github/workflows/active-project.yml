@@ -18,14 +18,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch latest active repo and update README
+      - name: Generate active-build.svg and update README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 << 'EOF'
+          import html
           import json
           import os
           import re
+          import textwrap
           import urllib.request
           from datetime import datetime
 
@@ -34,7 +36,7 @@ jobs:
           headers = {
               "Authorization": f"Bearer {token}",
               "Accept": "application/vnd.github+json",
-              "User-Agent": "active-project-updater"
+              "User-Agent": "active-project-svg-updater",
           }
 
           def fetch_json(url):
@@ -42,52 +44,158 @@ jobs:
               with urllib.request.urlopen(req) as resp:
                   return json.loads(resp.read().decode("utf-8"))
 
-          repos = fetch_json(f"https://api.github.com/users/{username}/repos?sort=pushed&direction=desc&per_page=15")
+          def clip(text, max_len):
+              text = " ".join((text or "").split())
+              if len(text) <= max_len:
+                  return text
+              return text[: max_len - 1].rstrip() + "…"
+
+          def esc(text):
+              return html.escape(text or "", quote=True)
+
+          repos = fetch_json(
+              f"https://api.github.com/users/{username}/repos?sort=pushed&direction=desc&per_page=20"
+          )
           target = (
               next((r for r in repos if r["name"].lower() != username.lower() and not r["fork"]), None)
               or next((r for r in repos if r["name"].lower() != username.lower()), None)
           )
 
           if target:
-              repo_name = target["name"]
+              repo_name_raw = target["name"]
               repo_url = target["html_url"]
-              desc = target["description"] or "Active build in progress — full documentation coming soon."
-              lang = target["language"] or "Multi-stack"
+              desc_raw = (target["description"] or "").strip() or (
+                  "Active repository in development — tracking latest commits and architecture updates."
+              )
+              lang_raw = (target["language"] or "").strip() or "Multi-stack"
 
-              commits = fetch_json(f"https://api.github.com/repos/{username}/{repo_name}/commits?per_page=1")
+              commits = fetch_json(
+                  f"https://api.github.com/repos/{username}/{repo_name_raw}/commits?per_page=1"
+              )
               latest = commits[0]
-              sha = latest["sha"][:7]
-              commit_url = latest["html_url"]
-              msg = latest["commit"]["message"].splitlines()[0]
+              sha_raw = latest["sha"][:7]
+              first_line = (latest["commit"]["message"] or "").splitlines()[0].strip() or "chore: update repository"
               raw_date = latest["commit"]["author"]["date"]
-              dt = datetime.strptime(raw_date, "%Y-%m-%dT%H:%M:%SZ").strftime("%b %d, %Y")
-
-              block = (
-                  f"#### <code>❯ ACTIVE_BUILD // Currently Working On</code>\n\n"
-                  f"### 🔨 [{repo_name}]({repo_url})\n\n"
-                  f"> {desc}\n\n"
-                  f"- **Primary Language:** `{lang}`\n"
-                  f"- **Latest Commit:** [`{sha}`]({commit_url}) — *{msg}* (`{dt}`)"
-              )
+              date_raw = datetime.strptime(raw_date, "%Y-%m-%dT%H:%M:%SZ").strftime("%b %d, %Y")
           else:
-              block = (
-                  "#### <code>❯ ACTIVE_BUILD // Currently Working On</code>\n\n"
-                  "> Preparing next public repository..."
-              )
+              repo_name_raw = "DevP3try // Workspace"
+              repo_url = f"https://github.com/{username}"
+              desc_raw = "Preparing next public build — check pinned repositories below."
+              lang_raw = "Multi-stack"
+              sha_raw = "0000000"
+              first_line = "init: workspace ready"
+              date_raw = datetime.utcnow().strftime("%b %d, %Y")
+
+          # Preparação segura de textos e dimensões
+          title_safe = esc(clip(repo_name_raw, 42))
+          lang_clipped = clip(lang_raw, 20)
+          lang_safe = esc(lang_clipped)
+          lang_pill_w = max(92, len(lang_clipped) * 7 + 34)
+          lang_pill_x = 872 - lang_pill_w
+
+          wrapped_desc = textwrap.wrap(" ".join(desc_raw.split()), width=90)
+          desc_line_1 = esc(wrapped_desc[0]) if len(wrapped_desc) >= 1 else ""
+          desc_line_2 = esc(clip(wrapped_desc[1], 90)) if len(wrapped_desc) >= 2 else ""
+
+          sha_safe = esc(sha_raw)
+          msg_safe = esc(clip(first_line, 62))
+          date_safe = esc(date_raw)
+
+          svg_content = f'''<svg width="100%" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="activeGlow" cx="92%" cy="15%" r="55%">
+                <stop offset="0%" stop-color="#D67A4B" stop-opacity="0.14"/>
+                <stop offset="60%" stop-color="#D4B974" stop-opacity="0.04"/>
+                <stop offset="100%" stop-color="#12100E" stop-opacity="0"/>
+              </radialGradient>
+              <style>
+                .mono {{ font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }}
+                .sans {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }}
+                .live-dot {{ animation: pulseDot 2.2s ease-in-out infinite; }}
+                .arrow-move {{ animation: slideArrow 1.8s ease-in-out infinite; }}
+                @keyframes pulseDot {{
+                  0%, 100% {{ opacity: 1; }}
+                  50% {{ opacity: 0.3; }}
+                }}
+                @keyframes slideArrow {{
+                  0%, 100% {{ transform: translateX(0px); opacity: 0.85; }}
+                  50% {{ transform: translateX(5px); opacity: 1; }}
+                }}
+              </style>
+            </defs>
+
+            <!-- Base do Card -->
+            <rect x="1" y="1" width="898" height="188" rx="12" fill="#12100E" stroke="#26221D" stroke-width="1.2"/>
+            <rect x="1" y="1" width="898" height="188" rx="12" fill="url(#activeGlow)"/>
+
+            <!-- Segmentos de Borda Destacada -->
+            <path d="M 1 26 L 1 13 Q 1 1 13 1 L 195 1" stroke="#D67A4B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M 705 189 L 887 189 Q 899 189 899 177 L 899 152" stroke="#D4B974" stroke-width="2" stroke-linecap="round"/>
+
+            <!-- Cabeçalho de Status -->
+            <circle cx="33" cy="28" r="4" fill="#6BB37B" class="live-dot"/>
+            <text x="45" y="32" fill="#8A8173" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">
+              ACTIVE_BUILD // LATEST PUSHED REPOSITORY
+            </text>
+
+            <!-- Pílula Dinâmica de Linguagem -->
+            <rect x="{lang_pill_x}" y="16" width="{lang_pill_w}" height="22" rx="6" fill="#181512" stroke="#D4B974" stroke-opacity="0.4"/>
+            <circle cx="{lang_pill_x + 13}" cy="27" r="3" fill="#D4B974"/>
+            <text x="{lang_pill_x + 23}" y="31" fill="#EAE3D2" class="mono" font-size="11" font-weight="600">{lang_safe}</text>
+
+            <!-- Nome do Repositório -->
+            <text x="28" y="69" fill="#D67A4B" class="mono" font-size="22" font-weight="700">❯</text>
+            <text x="48" y="69" fill="#EAE3D2" class="sans" font-size="24" font-weight="800" letter-spacing="-0.4">{title_safe}</text>
+
+            <!-- CTA Direita -->
+            <text x="842" y="65" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1">VIEW REPO</text>
+            <g class="arrow-move" stroke="#D67A4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="849" y1="61" x2="871" y2="61"/>
+              <polyline points="865 56 871 61 865 66"/>
+            </g>
+
+            <!-- Descrição (até 2 linhas) -->
+            <text x="28" y="96" fill="#9E9585" class="sans" font-size="13">{desc_line_1}</text>
+            <text x="28" y="115" fill="#9E9585" class="sans" font-size="13">{desc_line_2}</text>
+
+            <!-- Barra Inferior do Último Commit -->
+            <rect x="28" y="138" width="844" height="32" rx="6" fill="#181512" stroke="#221E19" stroke-width="1"/>
+            <rect x="36" y="144" width="54" height="20" rx="4" fill="#221E19"/>
+            <text x="63" y="157.5" text-anchor="middle" fill="#D4B974" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6">COMMIT</text>
+
+            <text x="100" y="158" fill="#D67A4B" class="mono" font-size="11.5" font-weight="700">{sha_safe}</text>
+            <text x="155" y="158" fill="#575046" class="mono" font-size="11.5">•</text>
+            <text x="167" y="158" fill="#EAE3D2" class="mono" font-size="11.5">{msg_safe}</text>
+
+            <text x="860" y="158" text-anchor="end" fill="#8A8173" class="mono" font-size="11">{date_safe}</text>
+          </svg>
+          '''
+
+          os.makedirs("assets", exist_ok=True)
+          with open("assets/active-build.svg", "w", encoding="utf-8") as f:
+              f.write(svg_content)
 
           with open("README.md", "r", encoding="utf-8") as f:
-              content = f.read()
+              readme = f.read()
+
+          snippet = (
+              f'<p align="center">\n'
+              f'  <a href="{esc(repo_url)}">\n'
+              f'    <img src="assets/active-build.svg" width="100%" alt="Active Build: {esc(repo_name_raw)}" />\n'
+              f'  </a>\n'
+              f'</p>'
+          )
 
           pattern = r"(<!--START_SECTION:active_project-->)(.*?)(<!--END_SECTION:active_project-->)"
-          new_content = re.sub(pattern, f"\\1\n\n{block}\n\n\\3", content, flags=re.DOTALL)
+          updated_readme = re.sub(pattern, f"\\1\n\n{snippet}\n\n\\3", readme, flags=re.DOTALL)
 
           with open("README.md", "w", encoding="utf-8") as f:
-              f.write(new_content)
+              f.write(updated_readme)
           EOF
 
-      - name: Commit and push updated README
+      - name: Commit and push updated SVG and README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update active project spotlight" && git push)
+          git add assets/active-build.svg README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update active build svg card" && git push)
