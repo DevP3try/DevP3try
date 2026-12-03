@@ -152,6 +152,15 @@
 <h4><code>❯ WAKATIME // Last 7 Days</code></h4>
 
 <!--START_SECTION:waka-->
+
+```rust
+From: 14 November 2026 - To: 03 December 2026
+
+Total Time: 2 hrs 26 mins
+
+Other         2 hrs 40 mins         >>>>>>>>>>>>>------------   52.36 %
+```
+
 <!--END_SECTION:waka-->
 
 </td>
