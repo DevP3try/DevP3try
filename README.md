@@ -129,8 +129,8 @@
 <!--START_SECTION:active_project-->
 
 <p align="center">
-  <a href="https://github.com/DevP3try">
-    <img src="assets/active-build.svg" width="100%" alt="Active Build" />
+  <a href="https://github.com/DevP3try/JJMC">
+    <img src="assets/active-build.svg" width="100%" alt="Active Build: JJMC" />
   </a>
 </p>
 
