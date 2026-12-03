@@ -19,7 +19,7 @@
 </br>
 
 <p>
-  <img src="https://img.shields.io/badge/01-IDENTITY_%26_ENGINEERING_TRACK_RECORD-181512?style=for-the-badge&labelColor=D4B974" alt="01 Identity and Track Record" />
+  <img src="https://img.shields.io/badge/01-ABOUT_ME_&_TRACK_RECORD-181512?style=for-the-badge&labelColor=D4B974" alt="01 Identity and Track Record" />
 </p>
 
 <table>
@@ -76,32 +76,28 @@
 
 <br />
 
-<table>
-  <tr>
-    <td width="46%" valign="middle">
-      <h4 align="center"><code>❯ CORE_TOOLKIT // Stack &amp; OS</code></h4>
-      <p align="center">
-        <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=python,java,c,cs,lua,kotlin,html,css,js,sqlite,linux,windows,git,vscode,eclipse&perline=5" alt="Curated Stack" />
-        </a>
-      </p>
-      <p align="center">
-        <sub>
-          <b>Core:</b> Python • Java • C • SQL • HTML/CSS/JS<br />
-          <b>Additional:</b> Lua • Kotlin • C# • REST APIs<br />
-          <b>OS &amp; Tools:</b> Linux • Windows • Git • VS Code • Eclipse
-        </sub>
-      </p>
-    </td>
-    <td width="54%" valign="middle">
-      <h4 align="center"><code>❯ ALL_TIME_TELEMETRY // Languages</code></h4>
-      <p align="center">
-        <!-- Cole aqui a URL SVG gerada em wakatime.com/share/embed (Languages / All Time) -->
-        <img src="https://wakatime.com/share/@DevP3try/SEU_ID_ALL_TIME.svg" width="100%" alt="WakaTime All-Time Languages" />
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+  <h4><code>❯ CORE_TOOLKIT // Stack, OS &amp; All-Time Telemetry</code></h4>
+
+  <p>
+    <a href="https://skillicons.dev">
+      <img src="https://skillicons.dev/icons?i=python,java,c,cs,lua,kotlin,html,css,js,sqlite,linux,windows,git,vscode,eclipse&perline=5" width="44%" alt="Curated Stack" />
+    </a>
+    &nbsp;&nbsp;
+    <!-- Substitua pela URL .svg gerada em wakatime.com/share/embed (Languages / All Time / Dark) -->
+    <img src="https://wakatime.com/share/@DevP3try/SEU_ID_ALL_TIME.svg" width="52%" alt="WakaTime All-Time Languages" />
+  </p>
+
+  <p>
+    <sub>
+      <b>Core:</b> Python • Java • C • SQL • HTML/CSS/JS</br>
+      <b>Additional:</b> Lua • Kotlin • C# • REST APIs</br>
+      <b>OS &amp; Tools:</b> Linux • Windows • Git • VS Code • Eclipse</br>
+    </sub>
+  </p>
+
+</div>
 
 ### `❯ SHIPPED_BUILDS // Featured Repositories`
 
@@ -130,37 +126,28 @@
   <img src="https://img.shields.io/badge/02-ACTIVE_WORKBENCH_%26_LIVE_TELEMETRY-181512?style=for-the-badge&labelColor=D67A4B" alt="02 Active Workbench and Live Telemetry" />
 </p>
 
-<table>
-<tr>
-<td width="48%" valign="top">
-
 <!--START_SECTION:active_project-->
+
+#### <code>❯ ACTIVE_BUILD // Currently Working On</code>
+
+> Syncing latest repository activity via GitHub Actions...
+
 <!--END_SECTION:active_project-->
 
-</td>
-<td width="52%" valign="top">
-<h4><code>❯ WAKATIME // Last 7 Days</code></h4>
+<br />
+
+#### <code>❯ WAKATIME // Last 7 Days</code>
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
-</td>
-</tr>
-</table>
-
-<table>
-  <tr>
-    <td width="46%" valign="middle">
-      <img src="https://streak-stats.demolab.com?user=DevP3try&background=0E0D0B&border=26221D&stroke=26221D&ring=D4B974&fire=D67A4B&currStreakNum=EAE3D2&sideNums=EAE3D2&currStreakLabel=D4B974&sideLabels=D4B974&dates=8A8173" alt="GitHub Streak" width="100%" />
-    </td>
-    <td width="54%" valign="middle">
-      <a href="https://leetcode.com/u/DevP3try/">
-        <img width="100%" src="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark&bg_color=0E0D0B&border_color=26221D&title_color=D4B974&text_color=EAE3D2" alt="LeetCode Stats" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DevP3try&background=0E0D0B&border=26221D&stroke=26221D&ring=D4B974&fire=D67A4B&currStreakNum=EAE3D2&sideNums=EAE3D2&currStreakLabel=D4B974&sideLabels=D4B974&dates=8A8173&card_width=500&card_height=225" width="49.3%" alt="GitHub Streak" />
+  <a href="https://leetcode.com/u/DevP3try/">
+    <img src="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark&bg_color=0E0D0B&border_color=26221D&title_color=D4B974&text_color=EAE3D2" width="49.3%" alt="LeetCode Stats" />
+  </a>
+</p>
 
 <div align="center">
-  <img src="chart-year.svg" width="100%" alt="Yearly Contribution Candles" />
+  <img src="chart-month.svg" width="100%" alt="Monthly Contribution Candles" />
 </div>
