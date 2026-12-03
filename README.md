@@ -2,8 +2,6 @@
 
   <img src="assets/banner.svg" width="100%" alt="Anderson Petry Banner" />
 
-  <br />
-
   <!-- TODO: Substitua 'seu-usuario' pelo seu handle real do LinkedIn -->
   <a href="https://www.linkedin.com/in/seu-usuario">
     <img src="https://img.shields.io/badge/LinkedIn-181512?style=for-the-badge&logo=linkedin&logoColor=D4B974" alt="LinkedIn" />
@@ -17,100 +15,152 @@
 
 </div>
 
-### 👨‍💻 About Me
-
-Computer Science undergraduate at **UNIP** focused on **Backend Development**, **Systems**, and **Automation**. I enjoy turning complex problems into clean, maintainable code—combining solid computer science fundamentals (data structures, algorithms, and relational databases) with practical tooling in **Linux** and **Git**.
-
-- 🎯 **Target Roles:** Backend Developer • Software Engineer (Intern / Junior) • Systems & Automation
-- 🎓 **Education:** B.Sc. in Computer Science @ UNIP
-- 🌍 **Languages:** Portuguese (Native) • English (Professional Working)
-- 🧩 **Problem Solving:** Regular practice on [LeetCode](https://leetcode.com/u/DevP3try/)
-
 ---
+</br>
 
-### 🛠️ Technical Skills
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,cs,c,postgres,sqlite,linux,windows,git,githubactions,vscode,idea" alt="Tech Stack" />
-  </a>
+<p>
+  <img src="https://img.shields.io/badge/01-IDENTITY_%26_ENGINEERING_TRACK_RECORD-181512?style=for-the-badge&labelColor=D4B974" alt="01 Identity and Track Record" />
 </p>
 
-| Domain | Technologies &amp; Competencies |
-| :--- | :--- |
-| **Backend &amp; Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
-| **Systems &amp; DevOps** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| **Core Engineering** | Algorithms &amp; Data Structures • Object-Oriented Programming • Workflow Automation • CLI Tooling |
-| **IDEs &amp; Tools** | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="https://img.shields.io/badge/🇺🇸_INTERNATIONAL_IT_EXPERIENCE_•_BLUE_SKY_HOME_REMODELING_(USA)-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="International IT Experience" />
+      </p>
+      <p align="center"><b>IT &amp; Digital Operations Lead • Lived &amp; Worked in the United States (~6 Months)</b></p>
+      <ul>
+        <li><b>Infrastructure &amp; Workspace Architecture:</b> Configured and administered the entire <b>Google Workspace</b> environment, domain settings, internal employee communications, and CRM workflows.</li>
+        <li><b>Web &amp; Operational Systems:</b> Managed the company's website and designed structured operational spreadsheets to streamline internal tracking and daily operations.</li>
+        <li><b>Cross-Team Coordination:</b> Acted as the technical bridge working alongside outsourced marketing and technology teams to align business goals with execution.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="https://img.shields.io/badge/🤖_AI--ASSISTED_WORKFLOW-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="AI-Assisted Workflow" />
+      </p>
+      <p align="center"><b>Critical Code Validation • Antigravity, OpenCode &amp; LLMs</b></p>
+      <ul>
+        <li><b>Practical AI Tooling:</b> Uses AI coding tools like <b>Antigravity</b> and <b>OpenCode</b> connected to both self-hosted local models and external APIs to speed up development and debugging.</li>
+        <li><b>Code Review &amp; Validation:</b> Treats AI suggestions strictly as a starting point—reading, testing, and validating every generated block to ensure logical accuracy and clean structure.</li>
+        <li><b>AI-Supported Projects:</b> Leverages generative AI as a pair-programming aid to build personal projects and solve roadblocks while maintaining full understanding of the codebase.</li>
+      </ul>
+    </td>
+  </tr>
+  
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="https://img.shields.io/badge/⚙️_MINDSET_&_LEADERSHIP-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="Mindset and Leadership" />
+      </p>
+      <p align="center"><b>Builder Since Age 11 • Structured Execution</b></p>
+      <ul>
+        <li><b>From-Scratch Builder:</b> Started coding at 11 with <kbd>Lua</kbd> to build games; driven by creating custom software to solve real problems—even when off-the-shelf tools already exist.</li>
+        <li><b>Roadmap-Driven:</b> Plans projects step by step following software engineering best practices to maintain full tracking and never skip critical stages.</li>
+        <li><b>Technical Leadership:</b> Organizes and delegates tasks in academic and event teams based on individual strengths while ensuring everyone learns the core concepts.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="https://img.shields.io/badge/🎯_DIRECTION_&_ADAPTABILITY-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="Direction and Adaptability" />
+      </p>
+      <p align="center"><b>B.Sc. Computer Science @ UNIP • Open to Any Stack</b></p>
+      <ul>
+        <li><b>Tool-Agnostic Approach:</b> Chooses the right tool for the problem—<kbd>Python</kbd> for automation, <kbd>Java</kbd> for data systems, <kbd>C</kbd> for low-level logic, and <kbd>HTML/CSS/JS</kbd> for interfaces.</li>
+        <li><b>Target Growth Areas:</b> Focused on advancing in software architecture, backend engineering, hardware/software integration, and workflow automation.</li>
+        <li><b>100% Adaptable:</b> Comfortable jumping into any new language, framework, or domain required by the team.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
----
+<br />
 
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <h4 align="center"><code>❯ CORE_TOOLKIT // Stack &amp; OS</code></h4>
+      <p align="center">
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=python,java,c,cs,lua,kotlin,html,css,js,sqlite,linux,windows,git,vscode,eclipse&perline=5" alt="Curated Stack" />
+        </a>
+      </p>
+      <p align="center">
+        <sub>
+          <b>Core:</b> Python • Java • C • SQL • HTML/CSS/JS<br />
+          <b>Additional:</b> Lua • Kotlin • C# • REST APIs<br />
+          <b>OS &amp; Tools:</b> Linux • Windows • Git • VS Code • Eclipse
+        </sub>
+      </p>
+    </td>
+    <td width="54%" valign="middle">
+      <h4 align="center"><code>❯ ALL_TIME_TELEMETRY // Languages</code></h4>
+      <p align="center">
+        <!-- Cole aqui a URL SVG gerada em wakatime.com/share/embed (Languages / All Time) -->
+        <img src="https://wakatime.com/share/@DevP3try/SEU_ID_ALL_TIME.svg" width="100%" alt="WakaTime All-Time Languages" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-### 🚀 Featured Projects (Preencha com seus projetos reais!)
-<!-- Substitua os nomes abaixo e descomente links conforme necessário -->
-
-| Project | Description & Impact | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **API REST + Auth** | API RESTful Python/FastAPI com PostgreSQL, auth JWT, Docker & GitHub Actions CI/CD. Reduziu deployment de 15min para 2min. | `Python` `FastAPI` `PostgreSQL` | [Repo](https://github.com/DevP3try/fastapi-auth) |\
-| **CLI Logs Processor** | Script Bash/C++ para parsear logs e gerar reports automáticos (usa regex, pipes & grep). Execução 40% mais rápida que alternativa. | `Bash` `C++` `Linux` | [Repo](https://github.com/DevP3try/log-cli) |\
-| **Inventory C# App** | Sistema desktop .NET WinForms para gestão de estoque com Entity Framework e SQL Server. Suporta CRUD completo + filtros. | `C#` `Entity Framework` `WinForms` | [Repo](https://github.com/DevP3try/inventory-app) |\
-
-*👉 **Dica:** Recrutadores escaneiam este bloco! Inclua impacto mensurável e link ao repo.*
-<!--
-### 🚀 Featured Projects
-Descomente e preencha com 2 a 4 projetos reais do seu GitHub (isso é o que mais pesa para recrutadores!):
-
-| Project | Description &amp; Impact | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **Nome do Projeto 1** | O que ele resolve + resultado mensurável (ex: API REST com autenticação JWT e testes automatizados) | `Python` `PostgreSQL` | [Repo](https://github.com/DevP3try/repo-1) |
-| **Nome do Projeto 2** | Ex: Script/ferramenta CLI para automatizar X reduzindo tempo manual | `Java` `SQLite` `Linux` | [Repo](https://github.com/DevP3try/repo-2) |
-| **Nome do Projeto 3** | Ex: Sistema em C#/C com foco em performance ou estrutura de dados | `C#` `Git` | [Repo](https://github.com/DevP3try/repo-3) |
--->
-
-
----
-
-
-
-### 📊 Metrics, Algorithms &amp; Consistency
+### `❯ SHIPPED_BUILDS // Featured Repositories`
 
 <p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=DevP3try&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <a href="https://leetcode.com/u/DevP3try/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcode-stats-six.vercel.app/DevP3try?theme=light" />
-      <img height="165" src="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark" alt="LeetCode Stats" />
-    </picture>
+  <a href="https://github.com/DevP3try">
+    <img src="assets/card-ai-cluster.svg" width="49.3%" alt="Local AI Cluster" />
   </a>
-</p>
-
-<p align="center">
-  <img src="./chart-year.svg" alt="GitHub Candles Chart" width="100%" />
+  <a href="https://github.com/DevP3try">
+    <img src="assets/card-sql-dao.svg" width="49.3%" alt="SQL & DAO Core" />
+  </a>
 </p>
 
 <details>
-<summary>⏱️ Weekly Coding Activity (WakaTime)</summary>
-
-<!--START_SECTION:waka-->
-```rust
-From: 30 November 2026 - To: 01 December 2026
-
-Total Time: 0 secs
-
-No activity tracked
-```
-<!--END_SECTION:waka-->
-
+  <summary><b>Explore more projects, utilities &amp; technical takeaways</b></summary>
+  <a href="https://github.com/DevP3try">
+    <img src="assets/compact-dns-switcher.svg" width="100%" alt="App-Scoped DNS Switcher" />
+  </a>
+  <a href="https://github.com/DevP3try">
+    <img src="assets/compact-sort-benchmark.svg" width="100%" alt="Sorting Algorithms Benchmark" />
+  </a>
 </details>
 
 ---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevP3try/DevP3try/main/dist/pet.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevP3try/DevP3try/main/dist/pet-light.svg" />
-    <img alt="YourTomo pixel cat" src="https://raw.githubusercontent.com/DevP3try/DevP3try/main/dist/pet.svg" width="85%" />
-  </picture>
+<p>
+  <img src="https://img.shields.io/badge/02-ACTIVE_WORKBENCH_%26_LIVE_TELEMETRY-181512?style=for-the-badge&labelColor=D67A4B" alt="02 Active Workbench and Live Telemetry" />
 </p>
+
+<table>
+<tr>
+<td width="48%" valign="top">
+
+<!--START_SECTION:active_project-->
+<!--END_SECTION:active_project-->
+
+</td>
+<td width="52%" valign="top">
+<h4><code>❯ WAKATIME // Last 7 Days</code></h4>
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
+
+</td>
+</tr>
+</table>
+
+<table>
+  <tr>
+    <td width="46%" valign="middle">
+      <img src="https://streak-stats.demolab.com?user=DevP3try&background=0E0D0B&border=26221D&stroke=26221D&ring=D4B974&fire=D67A4B&currStreakNum=EAE3D2&sideNums=EAE3D2&currStreakLabel=D4B974&sideLabels=D4B974&dates=8A8173" alt="GitHub Streak" width="100%" />
+    </td>
+    <td width="54%" valign="middle">
+      <a href="https://leetcode.com/u/DevP3try/">
+        <img width="100%" src="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark&bg_color=0E0D0B&border_color=26221D&title_color=D4B974&text_color=EAE3D2" alt="LeetCode Stats" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <img src="chart-year.svg" width="100%" alt="Yearly Contribution Candles" />
+</div>
