@@ -1,0 +1,64 @@
+<svg width="100%" viewBox="0 0 440 265" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow2" cx="88%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#6BB37B" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#D4B974" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#12100E" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .float-icon { animation: floatY 3.4s ease-in-out infinite; }
+      .slide-arrow { animation: arrowMove 1.8s ease-in-out infinite; }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes arrowMove { 0%, 100% { transform: translateX(0px); opacity: 0.85; } 50% { transform: translateX(6px); opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="263" rx="16" fill="#12100E" stroke="#26221D" stroke-width="1.2" />
+  <rect x="1" y="1" width="438" height="263" rx="16" fill="url(#glow2)" />
+
+  
+  <path d="M 1 28 L 1 17 Q 1 1 17 1 L 160 1" stroke="#D4B974" stroke-width="2" stroke-linecap="round" />
+  <path d="M 265 264 L 423 264 Q 439 264 439 248 L 439 218" stroke="#D67A4B" stroke-width="2" stroke-linecap="round" />
+
+  <text x="26" y="34" fill="#8A8173" class="mono" font-size="11" font-weight="700" letter-spacing="1.3">
+    02 / DATA &amp; BACKEND
+  </text>
+
+  
+  <g class="float-icon" stroke="#6BB37B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="387" cy="30" rx="19" ry="6.5" fill="#181512" />
+    <path d="M 368 30 L 368 44 C 368 47.6 376.5 50.5 387 50.5 C 397.5 50.5 406 47.6 406 44 L 406 30" />
+    <path d="M 368 44 L 368 58 C 368 61.6 376.5 64.5 387 64.5 C 397.5 64.5 406 61.6 406 58 L 406 44" stroke="#D4B974" />
+  </g>
+
+  <text x="26" y="84" fill="#EAE3D2" class="sans" font-size="29" font-weight="800" letter-spacing="-0.5">
+    SQL &amp; DAO Core
+  </text>
+
+  <text x="26" y="110" fill="#D4B974" class="sans" font-size="14" font-weight="600">
+    Multi-tier relational persistence.
+  </text>
+
+  <text x="26" y="138" fill="#9E9585" class="sans" font-size="13">
+    Normalized SQLite schemas integrated
+  </text>
+  <text x="26" y="157" fill="#9E9585" class="sans" font-size="13">
+    with Java &amp; C via clean DAO layers.
+  </text>
+
+  <line x1="26" y1="180" x2="414" y2="180" stroke="#26221D" stroke-width="1" />
+
+  <text x="26" y="205" fill="#EAE3D2" class="mono" font-size="12" font-weight="600">
+    Java <tspan fill="#D4B974">·</tspan> C <tspan fill="#D4B974">·</tspan> SQLite <tspan fill="#D4B974">·</tspan> DAO <tspan fill="#D4B974">·</tspan> SQL
+  </text>
+
+  <text x="26" y="241" fill="#8A8173" class="mono" font-size="11" font-weight="700" letter-spacing="1.2">
+    VIEW PROJECT
+  </text>
+  <g class="slide-arrow" stroke="#D67A4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="380" y1="237" x2="410" y2="237" />
+    <polyline points="403 231 410 237 403 243" />
+  </g>
+</svg>
