@@ -130,7 +130,12 @@
 
 #### <code>❯ ACTIVE_BUILD // Currently Working On</code>
 
-> Syncing latest repository activity via GitHub Actions...
+### 🔨 [JJMC](https://github.com/DevP3try/JJMC)
+
+> O JJMC é um utilitário avançado e leve escrito em Python que permite rotear o tráfego do aplicativo Discord através de proxies (HTTP/SOCKS) de forma transparente.  Projetado inicialmente com foco em usuários da América Latina, o JJMC resolve problemas de conectividade e protege a identidade do usuário, tudo isso sem sacrificar a qualidade.
+
+- **Primary Language:** `Python`
+- **Latest Commit:** [`940c2ac`](https://github.com/DevP3try/JJMC/commit/940c2ac6d750ccd53737ee861d67bf90148c82b0) — *Add auto-start feature and update README.md to reflect new functionality* (`Aug 25, 2026`)
 
 <!--END_SECTION:active_project-->
 
@@ -139,6 +144,15 @@
 #### <code>❯ WAKATIME // Last 7 Days</code>
 
 <!--START_SECTION:waka-->
+
+```rust
+From: 14 November 2026 - To: 03 December 2026
+
+Total Time: 2 hrs 26 mins
+
+Other         2 hrs 40 mins         >>>>>>>>>>>>>------------   52.36 %
+```
+
 <!--END_SECTION:waka-->
 
 <p align="center">
