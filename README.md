@@ -103,8 +103,16 @@
 
   <p>
     <!--START_SECTION:waka_all_time-->
-
-    <!--END_SECTION:waka_all_time-->
+```text
+💬 Core Languages (All-Time):
+Python           15 mins             █████████████░░░░░░░░░░░░   53.91%
+Java             13 mins             ████████████░░░░░░░░░░░░░   46.09%
+C                0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+C#               0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+Web Stacks       0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+SQL              0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+```
+<!--END_SECTION:waka_all_time-->
   </p>
   <p>
     <a href="https://skillicons.dev">
