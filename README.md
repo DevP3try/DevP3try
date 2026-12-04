@@ -131,8 +131,8 @@
 <!--START_SECTION:active_project-->
 
 <p align="center">
-  <a href="https://github.com/DevP3try">
-    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench" />
+  <a href="https://github.com/DevP3try/JJMC">
+    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench: JJMC" />
   </a>
 </p>
 
