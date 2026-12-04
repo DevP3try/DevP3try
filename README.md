@@ -101,22 +101,21 @@
 
   <h4><code>❯ CORE_TOOLKIT // Stack, OS &amp; All-Time Telemetry</code></h4>
 
-  <p>
-    <!--START_SECTION:waka_all_time-->
+<!--START_SECTION:waka_all_time-->
+<p>
 ```text
-💬 Core Languages (All-Time):
-Python           15 mins             █████████████░░░░░░░░░░░░   53.91%
-Java             13 mins             ████████████░░░░░░░░░░░░░   46.09%
-C                0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
-C#               0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
-Web Stacks       0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
-SQL              0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+Python           15 mins             █████████████░░░░░░░░░░░░    53.91%
+Java             13 mins             ████████████░░░░░░░░░░░░░    46.09%
+C                0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
+C#               0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
+Web Stacks       0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
+SQL              0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
 ```
 <!--END_SECTION:waka_all_time-->
-  </p>
+<p>
   <p>
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=python,java,c,cs,lua,kotlin,html,css,js,sqlite,linux,windows,git,vscode,eclipse&perline=5" width="44%" alt="Curated Stack" />
+      <img src="https://skillicons.dev/icons?i=python,java,c,cs,lua,kotlin,html,css,js,sqlite,linux,windows,git,vscode,eclipse&perline=8" width="60%" alt="Curated Stack" />
     </a>
   </p>
   <p>
