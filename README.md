@@ -195,7 +195,3 @@
     <img src="https://leetcode-stats-six.vercel.app/DevP3try?theme=dark&bg_color=0E0D0B&border_color=26221D&title_color=D4B974&text_color=EAE3D2" width="49.3%" alt="LeetCode Stats" />
   </a>
 </p>
-
-<div align="center">
-  <img src="chart-daily.svg" width="100%" alt="Monthly Contribution Candles" />
-</div>
