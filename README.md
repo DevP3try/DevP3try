@@ -17,36 +17,69 @@
 
 ---
 </br>
-
 <p>
-  <img src="https://img.shields.io/badge/01-ABOUT_ME_&_TRACK_RECORD-181512?style=for-the-badge&labelColor=D4B974" alt="01 Identity and Track Record" />
+  <img src="https://img.shields.io/badge/01-ABOUT_ME_%26_TRACK_RECORD-181512?style=for-the-badge&labelColor=D4B974" alt="01 About Me and Track Record" />
 </p>
 
+<details>
+<summary>
+  <img src="https://img.shields.io/badge/CLICK_TO_EXPAND-About_Me,_USA_IT_Experience_%26_Engineering_Focus-181512?style=for-the-badge&labelColor=D4B974" alt="Click to expand About Me" align="absmiddle" />
+</summary>
+
+<br />
+
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="https://img.shields.io/badge/🇺🇸_INTERNATIONAL_IT_EXPERIENCE_•_BLUE_SKY_HOME_REMODELING_(USA)-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="International IT Experience" />
-      </p>
-      <p align="center"><b>IT &amp; Digital Operations Lead • Lived &amp; Worked in the United States (~6 Months)</b></p>
-      <ul>
-        <li><b>Infrastructure &amp; Workspace Architecture:</b> Configured and administered the entire <b>Google Workspace</b> environment, domain settings, internal employee communications, and CRM workflows.</li>
-        <li><b>Web &amp; Operational Systems:</b> Managed the company's website and designed structured operational spreadsheets to streamline internal tracking and daily operations.</li>
-        <li><b>Cross-Team Coordination:</b> Acted as the technical bridge working alongside outsourced marketing and technology teams to align business goals with execution.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center">
-        <img src="https://img.shields.io/badge/🤖_AI--ASSISTED_WORKFLOW-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="AI-Assisted Workflow" />
-      </p>
-      <p align="center"><b>Critical Code Validation • Antigravity, OpenCode &amp; LLMs</b></p>
-      <ul>
-        <li><b>Practical AI Tooling:</b> Uses AI coding tools like <b>Antigravity</b> and <b>OpenCode</b> connected to both self-hosted local models and external APIs to speed up development and debugging.</li>
-        <li><b>Code Review &amp; Validation:</b> Treats AI suggestions strictly as a starting point—reading, testing, and validating every generated block to ensure logical accuracy and clean structure.</li>
-        <li><b>AI-Supported Projects:</b> Leverages generative AI as a pair-programming aid to build personal projects and solve roadblocks while maintaining full understanding of the codebase.</li>
-      </ul>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+  <p align="center">
+    <img src="https://img.shields.io/badge/🇺🇸_INTERNATIONAL_IT_EXPERIENCE_•_BLUE_SKY_HOME_REMODELING_(USA)-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="International IT Experience" />
+  </p>
+  <p align="center"><b>IT &amp; Digital Operations Lead • Lived &amp; Worked in the United States (~6 Months)</b></p>
+  <ul>
+    <li><b>Infrastructure &amp; Workspace Architecture:</b> Configured and administered the entire <b>Google Workspace</b> environment, domain settings, internal employee communications, and CRM workflows.</li>
+    <li><b>Web &amp; Operational Systems:</b> Managed the company's website and designed structured operational spreadsheets to streamline internal tracking and daily operations.</li>
+    <li><b>Cross-Team Coordination:</b> Acted as the technical bridge working alongside outsourced marketing and technology teams to align business goals with execution.</li>
+  </ul>
+</td>
+<td width="50%" valign="top">
+  <p align="center">
+    <img src="https://img.shields.io/badge/🤖_AI--ASSISTED_WORKFLOW-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="AI-Assisted Workflow" />
+  </p>
+  <p align="center"><b>Critical Code Validation • Antigravity, OpenCode &amp; LLMs</b></p>
+  <ul>
+    <li><b>Practical AI Tooling:</b> Uses AI coding tools like <b>Antigravity</b> and <b>OpenCode</b> connected to both self-hosted local models and external APIs to speed up development and debugging.</li>
+    <li><b>Code Review &amp; Validation:</b> Treats AI suggestions strictly as a starting point—reading, testing, and validating every generated block to ensure logical accuracy and clean structure.</li>
+    <li><b>AI-Supported Projects:</b> Leverages generative AI as a pair-programming aid to build personal projects and solve roadblocks while maintaining full understanding of the codebase.</li>
+  </ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <p align="center">
+    <img src="https://img.shields.io/badge/⚙️_AUTOMATION_%26_SYSTEMS_INFRASTRUCTURE-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="Automation and Systems Infrastructure" />
+  </p>
+  <p align="center"><b>Workflow Engineering • Dual-OS Environments &amp; Local Infra</b></p>
+  <ul>
+    <li><b>Workflow &amp; GUI Automation:</b> Builds standalone utilities and background automation tools in <b>Python</b> (<code>PyAutoGUI</code>, <code>pynput</code>, <code>PyInstaller</code>) to eliminate repetitive operational bottlenecks.</li>
+    <li><b>Local Inference &amp; Networking:</b> Runs self-hosted LLM servers over LAN (<b>Ollama</b> + <b>OpenCode</b>), custom proxy routing utilities, and split-tunneling setups across workstations.</li>
+    <li><b>Custom OS Environments:</b> Operates tailored tiling window manager workflows on <b>Linux</b> (Wayland/Niri) and <b>Windows</b> (Komorebi) backed by custom-built desktop hardware.</li>
+  </ul>
+</td>
+<td width="50%" valign="top">
+  <p align="center">
+    <img src="https://img.shields.io/badge/🎓_CS_FUNDAMENTALS_%26_ACADEMIC_CORE-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="CS Fundamentals and Academic Core" />
+  </p>
+  <p align="center"><b>B.Sc. Computer Science @ UNIP • Core Engineering Pillars</b></p>
+  <ul>
+    <li><b>Programming Paradigms &amp; OOP:</b> Building solid foundations in structured logic with <b>C</b> and <b>Python</b>, alongside Object-Oriented Programming (encapsulation, inheritance, polymorphism) in <b>Java</b>.</li>
+    <li><b>Data Structures &amp; Complexity:</b> Studying arrays, linked lists, stacks, queues, trees, sorting/searching mechanics, and <code>Big-O</code> efficiency to write clean, predictable code.</li>
+    <li><b>Databases &amp; Software Engineering:</b> Applying relational modeling, normalization, SQL querying, and structured project lifecycles (requirements, architecture, and documentation) in academic team builds.</li>
+  </ul>
+</td>
+</tr>
+</table>
+
+</details>
   
   <tr>
     <td width="50%" valign="top">
@@ -76,7 +109,11 @@
 
 <br />
 
-### `❯ SHIPPED_BUILDS // Featured Repositories`
+<p>
+  <img src="https://img.shields.io/badge/SHIPPED_BUILDS-Featured_Projects_%26_Systems-181512?style=for-the-badge&labelColor=D4B974" alt="Shipped Builds" />
+  <br />
+  <sub><i>Selected production utilities, low-level experiments, and full-stack engineering builds.</i></sub>
+</p>
 
 <p align="center">
   <a href="https://github.com/DevP3try">
@@ -88,7 +125,10 @@
 </p>
 
 <details>
-  <summary><b>Explore more projects, utilities &amp; technical takeaways</b></summary>
+  <summary>
+  <img src="https://img.shields.io/badge/%EF%BC%8B_EXPAND_ARCHIVE-Explore_More_Projects,_Utilities_%26_Technical_Takeaways-181512?style=for-the-badge&labelColor=D67A4B" alt="Explore more projects, utilities and technical takeaways" align="absmiddle" />
+  </summary>
+  </br>
   <a href="https://github.com/DevP3try">
     <img src="assets/compact-dns-switcher.svg" width="100%" alt="App-Scoped DNS Switcher" />
   </a>
