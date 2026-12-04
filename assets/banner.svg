@@ -1,129 +1,108 @@
-<svg width="100%" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" viewBox="0 0 900 268" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E1B17" stroke-width="0.7" stroke-opacity="0.65" />
+    <pattern id="bgGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#EAE3D2" stroke-opacity="0.025" stroke-width="1" />
     </pattern>
-
-    
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
+    <radialGradient id="ambientGlow" cx="82%" cy="52%" r="55%">
+      <stop offset="0%" stop-color="#D4B974" stop-opacity="0.07" />
+      <stop offset="55%" stop-color="#6BB37B" stop-opacity="0.02" />
+      <stop offset="100%" stop-color="#12100E" stop-opacity="0" />
+    </radialGradient>
     <style>
-      .mono {
-        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, Monaco, monospace;
-      }
-      .cursor {
-        animation: blink 1.1s steps(2, start) infinite;
-      }
-      .pulse {
-        animation: pulseGlow 2.4s ease-in-out infinite;
-      }
-      .data-flow {
-        stroke-dasharray: 4 4;
-        animation: flowLine 1.8s linear infinite;
-      }
-      @keyframes blink {
-        to { visibility: hidden; }
-      }
-      @keyframes pulseGlow {
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+      .cursor { animation: blinkCursor 1.1s steps(1) infinite; }
+      @keyframes pulseDot {
         0%, 100% { opacity: 1; }
-        50% { opacity: 0.3; }
+        50% { opacity: 0.35; }
       }
-      @keyframes flowLine {
-        to { stroke-dashoffset: -16; }
+      @keyframes blinkCursor {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
       }
     </style>
   </defs>
 
   
-  <rect x="1" y="1" width="898" height="218" rx="12" fill="#0E0D0B" />
-  <rect x="1" y="1" width="898" height="218" rx="12" fill="url(#grid)" />
-  <rect x="1" y="1" width="898" height="218" rx="12" stroke="#D4B974" stroke-opacity="0.45" stroke-width="1.2" />
+  <rect x="1" y="1" width="898" height="266" rx="14" fill="#12100E" stroke="#2D2821" stroke-width="1.2" />
+  <rect x="2" y="44" width="896" height="222" rx="13" fill="url(#bgGrid)" />
+  <rect x="1" y="1" width="898" height="266" rx="14" fill="url(#ambientGlow)" />
 
   
-  <path d="M 1 13 Q 1 1 13 1 L 887 1 Q 899 1 899 13 L 899 35 L 1 35 Z" fill="#161411" />
-  <line x1="1" y1="35" x2="899" y2="35" stroke="#26221D" stroke-width="1" />
+  <rect x="18" y="12" width="22" height="20" rx="4" fill="#D4B974" />
+  <text x="29" y="26" text-anchor="middle" fill="#12100E" class="mono" font-size="11" font-weight="800">1</text>
+
+  <text x="50" y="26" fill="#8A8173" class="mono" font-size="11" font-weight="700" letter-spacing="0.6">DEV</text>
+  <text x="77" y="26" fill="#3B352D" class="mono" font-size="11">|</text>
+  <text x="89" y="26" fill="#EAE3D2" class="mono" font-size="11" font-weight="700">~/github/DevP3try</text>
 
   
-  <rect x="18" y="8" width="24" height="18" rx="4" fill="#D4B974" />
-  <text x="30" y="21" text-anchor="middle" fill="#0E0D0B" class="mono" font-size="11" font-weight="700">1</text>
+  <rect x="738" y="11" width="144" height="22" rx="11" fill="#181512" stroke="#26221D" stroke-width="1" />
+  <circle cx="753" cy="22" r="3.5" fill="#6BB37B" class="pulse" />
+  <text x="764" y="25.5" fill="#6BB37B" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">OPEN TO WORK</text>
 
   
-  <text x="54" y="21" fill="#8A8173" class="mono" font-size="11">
-    DEV  <tspan fill="#36312A">|</tspan>  <tspan fill="#EAE3D2">~/github/DevP3try</tspan>
+  <line x1="1" y1="44" x2="899" y2="44" stroke="#26221D" stroke-width="1" />
+
+  
+  <text x="34" y="86" fill="#D67A4B" class="mono" font-size="13" font-weight="700">❯</text>
+  <text x="49" y="86" fill="#8A8173" class="mono" font-size="13" font-weight="600">whoami --role</text>
+
+  <text x="34" y="130" fill="#EAE3D2" class="mono" font-size="35" font-weight="800" letter-spacing="-0.8">Anderson Petry</text>
+
+  <text x="34" y="158" fill="#D4B974" class="mono" font-size="13" font-weight="700">
+    Computer Science <tspan fill="#6E6659">•</tspan> Software &amp; Systems Developer
   </text>
 
   
-  <rect x="734" y="8" width="148" height="18" rx="9" fill="#1E1B17" stroke="#2D2822" stroke-width="1" />
-  <circle cx="747" cy="17" r="3.5" fill="#6BB37B" filter="url(#softGlow)" class="pulse" />
-  <text x="757" y="20.5" fill="#6BB37B" class="mono" font-size="10" font-weight="700">OPEN TO WORK</text>
+  <rect x="34" y="182" width="64" height="28" rx="6" fill="#181512" stroke="#2A251F" stroke-width="1" />
+  <text x="66" y="200" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Python</text>
+
+  <rect x="106" y="182" width="52" height="28" rx="6" fill="#181512" stroke="#2A251F" stroke-width="1" />
+  <text x="132" y="200" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Java</text>
+
+  <rect x="166" y="182" width="66" height="28" rx="6" fill="#181512" stroke="#2A251F" stroke-width="1" />
+  <text x="199" y="200" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">C# / C</text>
+
+  <rect x="240" y="182" width="46" height="28" rx="6" fill="#181512" stroke="#2A251F" stroke-width="1" />
+  <text x="263" y="200" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">SQL</text>
+
+  <rect x="294" y="182" width="60" height="28" rx="6" fill="#152118" stroke="#2B4C34" stroke-width="1" />
+  <text x="324" y="200" text-anchor="middle" fill="#6BB37B" class="mono" font-size="11.5" font-weight="700">Linux</text>
 
   
-  <text x="36" y="72" class="mono" font-size="13">
-    <tspan fill="#D67A4B" font-weight="700">❯</tspan>
-    <tspan fill="#8A8173"> whoami --role</tspan>
-  </text>
+  <rect x="438" y="62" width="434" height="184" rx="10" fill="#161310" stroke="#26221D" stroke-width="1.1" />
 
   
-  <text x="36" y="114" fill="#EAE3D2" class="mono" font-size="36" font-weight="700" letter-spacing="-0.5">Anderson Petry</text>
-  <rect x="348" y="86" width="12" height="32" rx="2" fill="#D4B974" filter="url(#softGlow)" class="cursor" />
+  <text x="452" y="80" fill="#6BB37B" class="mono" font-size="10.5" font-weight="700">❯</text>
+  <text x="465" y="80" fill="#8A8173" class="mono" font-size="10.5" font-weight="700">~/devp3try/workstation</text>
+  <rect x="612" y="71" width="6" height="10" fill="#D4B974" class="cursor" />
+  <text x="858" y="80" text-anchor="end" fill="#575046" class="mono" font-size="9.5" font-weight="600">SP • BR</text>
+
+  <line x1="438" y1="90" x2="872" y2="90" stroke="#221E19" stroke-width="1" />
 
   
-  <text x="36" y="144" fill="#D4B974" class="mono" font-size="14" font-weight="500">
-    Computer Science  <tspan fill="#575046">•</tspan>  Software &amp; Systems Developer
-  </text>
+  <text x="452" y="110" fill="#D4B974" class="mono" font-size="10" font-weight="700">SPECIALTIES</text>
+  <text x="534" y="110" fill="#3B352D" class="mono" font-size="10">│</text>
+  <text x="546" y="110" fill="#EAE3D2" class="mono" font-size="10" font-weight="600">Backend Systems, Automation &amp; Data</text>
 
-  
-  <g class="mono" font-size="11" font-weight="600">
-    <rect x="36" y="166" width="66" height="24" rx="5" fill="#181512" stroke="#D4B974" stroke-opacity="0.28" />
-    <text x="69" y="182" text-anchor="middle" fill="#EAE3D2">Python</text>
+  <text x="452" y="134" fill="#D67A4B" class="mono" font-size="10" font-weight="700">LANGUAGES</text>
+  <text x="534" y="134" fill="#3B352D" class="mono" font-size="10">│</text>
+  <text x="546" y="134" fill="#EAE3D2" class="mono" font-size="10" font-weight="600">Python • Java • C • C# • SQL • JS</text>
 
-    <rect x="110" y="166" width="54" height="24" rx="5" fill="#181512" stroke="#D4B974" stroke-opacity="0.28" />
-    <text x="137" y="182" text-anchor="middle" fill="#EAE3D2">Java</text>
+  <text x="452" y="158" fill="#6BB37B" class="mono" font-size="10" font-weight="700">TOOLING</text>
+  <text x="534" y="158" fill="#3B352D" class="mono" font-size="10">│</text>
+  <text x="546" y="158" fill="#EAE3D2" class="mono" font-size="10" font-weight="600">Git • SQLite • REST APIs • PyInstaller</text>
 
-    <rect x="172" y="166" width="66" height="24" rx="5" fill="#181512" stroke="#D4B974" stroke-opacity="0.28" />
-    <text x="205" y="182" text-anchor="middle" fill="#EAE3D2">C# / C</text>
+  <text x="452" y="182" fill="#9B8FB2" class="mono" font-size="10" font-weight="700">ENVIRONMENT</text>
+  <text x="534" y="182" fill="#3B352D" class="mono" font-size="10">│</text>
+  <text x="546" y="182" fill="#EAE3D2" class="mono" font-size="10" font-weight="600">Linux (Wayland) • Windows • Ollama</text>
 
-    <rect x="246" y="166" width="48" height="24" rx="5" fill="#181512" stroke="#D4B974" stroke-opacity="0.28" />
-    <text x="270" y="182" text-anchor="middle" fill="#EAE3D2">SQL</text>
+  <text x="452" y="206" fill="#D4B974" class="mono" font-size="10" font-weight="700">TRACK RECORD</text>
+  <text x="534" y="206" fill="#3B352D" class="mono" font-size="10">│</text>
+  <text x="546" y="206" fill="#EAE3D2" class="mono" font-size="10" font-weight="600">USA IT Ops Lead • B.Sc. CS @ UNIP</text>
 
-    <rect x="302" y="166" width="60" height="24" rx="5" fill="#181512" stroke="#6BB37B" stroke-opacity="0.38" />
-    <text x="332" y="182" text-anchor="middle" fill="#6BB37B">Linux</text>
-  </g>
-
-  
-  <rect x="616" y="54" width="248" height="140" rx="8" fill="#14120F" stroke="#26221D" stroke-width="1" />
-  <text x="630" y="72" fill="#8A8173" class="mono" font-size="10">ARCHITECTURE // OVERVIEW</text>
-  <line x1="616" y1="80" x2="864" y2="80" stroke="#26221D" stroke-width="1" />
-
-  
-  <path d="M 672 114 L 740 100 L 808 114" stroke="#D4B974" stroke-width="1.3" stroke-opacity="0.55" fill="none" />
-  <path d="M 672 114 L 740 162 L 808 114" stroke="#9B8FB2" stroke-width="1.3" stroke-opacity="0.55" fill="none" />
-  <line x1="740" y1="100" x2="740" y2="162" stroke="#D67A4B" stroke-width="1.4" stroke-opacity="0.85" class="data-flow" />
-
-  
-  
-  <circle cx="672" cy="114" r="16" fill="#181512" stroke="#D4B974" stroke-width="1.5" />
-  <text x="672" y="118" text-anchor="middle" fill="#D4B974" class="mono" font-size="10" font-weight="700">SYS</text>
-
-  
-  <circle cx="740" cy="100" r="15" fill="#181512" stroke="#D67A4B" stroke-width="1.5" />
-  <text x="740" y="104" text-anchor="middle" fill="#D67A4B" class="mono" font-size="10" font-weight="700">ALG</text>
-
-  
-  <circle cx="808" cy="114" r="16" fill="#181512" stroke="#6BB37B" stroke-width="1.5" />
-  <text x="808" y="118" text-anchor="middle" fill="#6BB37B" class="mono" font-size="10" font-weight="700">API</text>
-
-  
-  <circle cx="740" cy="162" r="15" fill="#181512" stroke="#9B8FB2" stroke-width="1.5" />
-  <text x="740" y="166" text-anchor="middle" fill="#9B8FB2" class="mono" font-size="10" font-weight="700">DB</text>
-
-  
-  <text x="852" y="184" text-anchor="end" fill="#575046" class="mono" font-size="9">SP • BR</text>
+  <text x="452" y="230" fill="#8A8173" class="mono" font-size="10" font-weight="700">APPROACH</text>
+  <text x="534" y="230" fill="#3B352D" class="mono" font-size="10">│</text>
+  <text x="546" y="230" fill="#9E9585" class="mono" font-size="10">End-to-End Builds &amp; Empirical Testing</text>
 </svg>
