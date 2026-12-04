@@ -102,15 +102,17 @@
   <h4><code>❯ CORE_TOOLKIT // Stack, OS &amp; All-Time Telemetry</code></h4>
 
 <!--START_SECTION:waka_all_time-->
-<p>
+
 ```text
-Python           15 mins             █████████████░░░░░░░░░░░░    53.91%
-Java             13 mins             ████████████░░░░░░░░░░░░░    46.09%
-C                0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
-C#               0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
-Web Stacks       0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
-SQL              0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░     0.00%
+💬 Core Languages (All-Time):
+Python           15 mins             █████████████░░░░░░░░░░░░   53.91%
+Java             13 mins             ████████████░░░░░░░░░░░░░   46.09%
+C                0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+C#               0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+Web Stacks       0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
+SQL              0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
 ```
+
 <!--END_SECTION:waka_all_time-->
 <p>
   <p>
