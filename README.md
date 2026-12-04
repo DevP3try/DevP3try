@@ -99,7 +99,10 @@
 
 <div align="center">
 
-  <h4><code>❯ CORE_TOOLKIT // Stack, OS &amp; All-Time Telemetry</code></h4>
+  <h4><code>❯ CORE_TOOLKIT // Stack, OS &amp; All-Time Telemetry</code></br>
+  <sub><i>WakaTime tracking started on December 1, 2026.</i></sub>
+  </h4>
+  
 
 <!--START_SECTION:waka_all_time-->
 

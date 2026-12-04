@@ -103,21 +103,22 @@ jobs:
               m_lbl = "min" if mins == 1 else "mins"
               return f"{mins} {m_lbl}"
 
+          BAR_LEN = 36
           total_core_secs = sum(buckets.values())
           sorted_items = sorted(buckets.items(), key=lambda kv: kv[1], reverse=True)
 
           rows = []
           for label, secs in sorted_items:
               pct = (secs / total_core_secs * 100.0) if total_core_secs > 0 else 0.0
-              filled = round((pct / 100.0) * 25)
-              bar = "█" * filled + "░" * (25 - filled)
+              filled = round((pct / 100.0) * BAR_LEN)
+              bar = "█" * filled + "░" * (BAR_LEN - filled)
               dur = format_duration(secs)
 
-              col_lang = f"{label:<12}".replace(" ", "&nbsp;")
+              col_lang = f"{label:<13}".replace(" ", "&nbsp;")
               col_stat = f"{pct:6.2f}% • {dur:<15}".replace(" ", "&nbsp;")
               rows.append(f"    <kbd>{col_lang}</kbd> <code>{bar}</code> <code>{col_stat}</code>")
 
-          block = "  <p>\n" + "<br />\n".join(rows) + "\n  </p>"
+          block = "  <h3>\n" + "<br />\n".join(rows) + "\n  </h3>"
 
           with open("README.md", "r", encoding="utf-8") as f:
               readme = f.read()
@@ -133,6 +134,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git rm -f --ignore-unmatch assets/wakatime-telemetry.svg assets/wakatime-all-time.svg
           git add README.md
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update wakatime all-time core languages" && git push)
