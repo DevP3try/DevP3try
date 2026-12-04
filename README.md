@@ -128,9 +128,16 @@
   <img src="https://img.shields.io/badge/02-ACTIVE_WORKBENCH_%26_LIVE_TELEMETRY-181512?style=for-the-badge&labelColor=D67A4B" alt="02 Active Workbench and Live Telemetry" />
 </p>
 
-<div align="center">
-  <img src="assets/wakatime-weekly.svg" width="100%" alt="WakaTime Last 7 Days" />
-</div>
+<!--START_SECTION:active_project-->
+
+<p align="center">
+  <a href="https://github.com/DevP3try">
+    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench" />
+  </a>
+</p>
+
+<!--END_SECTION:active_project-->
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=DevP3try&background=0E0D0B&border=26221D&stroke=26221D&ring=D4B974&fire=D67A4B&currStreakNum=EAE3D2&sideNums=EAE3D2&currStreakLabel=D4B974&sideLabels=D4B974&dates=8A8173&card_width=500&card_height=225" width="49.3%" alt="GitHub Streak" />

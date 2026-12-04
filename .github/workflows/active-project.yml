@@ -1,4 +1,4 @@
-name: Update Active Project Spotlight
+name: Update Active Workbench SVG
 
 on:
   schedule:
@@ -6,23 +6,27 @@ on:
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/active-project.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update-active-project:
+  update-active-workbench:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate active-build.svg and update README
+      - name: Generate unified active-workbench.svg and update README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
         run: |
           python3 << 'EOF'
+          import base64
           import html
           import json
           import os
@@ -32,29 +36,35 @@ jobs:
           from datetime import datetime
 
           username = os.environ["GITHUB_REPOSITORY_OWNER"]
-          token = os.environ["GITHUB_TOKEN"]
-          headers = {
-              "Authorization": f"Bearer {token}",
+          gh_token = os.environ["GITHUB_TOKEN"]
+          waka_key = os.environ.get("WAKATIME_API_KEY", "").strip()
+
+          gh_headers = {
+              "Authorization": f"Bearer {gh_token}",
               "Accept": "application/vnd.github+json",
-              "User-Agent": "active-project-svg-updater",
+              "User-Agent": "DevP3try-Active-Workbench-SVG",
           }
 
-          def fetch_json(url):
+          PALETTE = ["#D4B974", "#D67A4B", "#6BB37B", "#9B8FB2"]
+
+          def fetch_json(url, headers, timeout=20):
               req = urllib.request.Request(url, headers=headers)
-              with urllib.request.urlopen(req) as resp:
+              with urllib.request.urlopen(req, timeout=timeout) as resp:
                   return json.loads(resp.read().decode("utf-8"))
 
           def clip(text, max_len):
-              text = " ".join((text or "").split())
+              text = " ".join(str(text or "").split())
               if len(text) <= max_len:
                   return text
               return text[: max_len - 1].rstrip() + "…"
 
           def esc(text):
-              return html.escape(text or "", quote=True)
+              return html.escape(str(text or ""), quote=True)
 
+          # 1. Buscar último repositório ativo no GitHub
           repos = fetch_json(
-              f"https://api.github.com/users/{username}/repos?sort=pushed&direction=desc&per_page=20"
+              f"https://api.github.com/users/{username}/repos?sort=pushed&direction=desc&per_page=20",
+              gh_headers,
           )
           target = (
               next((r for r in repos if r["name"].lower() != username.lower() and not r["fork"]), None)
@@ -70,7 +80,8 @@ jobs:
               lang_raw = (target["language"] or "").strip() or "Multi-stack"
 
               commits = fetch_json(
-                  f"https://api.github.com/repos/{username}/{repo_name_raw}/commits?per_page=1"
+                  f"https://api.github.com/repos/{username}/{repo_name_raw}/commits?per_page=1",
+                  gh_headers,
               )
               latest = commits[0]
               sha_raw = latest["sha"][:7]
@@ -80,32 +91,104 @@ jobs:
           else:
               repo_name_raw = "DevP3try // Workspace"
               repo_url = f"https://github.com/{username}"
-              desc_raw = "Preparing next public build — check pinned repositories below."
+              desc_raw = "Preparing next public build — check pinned repositories above."
               lang_raw = "Multi-stack"
               sha_raw = "0000000"
               first_line = "init: workspace ready"
               date_raw = datetime.utcnow().strftime("%b %d, %Y")
 
-          # Preparação segura de textos e dimensões
           title_safe = esc(clip(repo_name_raw, 42))
           lang_clipped = clip(lang_raw, 20)
           lang_safe = esc(lang_clipped)
           lang_pill_w = max(92, len(lang_clipped) * 7 + 34)
           lang_pill_x = 872 - lang_pill_w
 
-          wrapped_desc = textwrap.wrap(" ".join(desc_raw.split()), width=90)
+          wrapped_desc = textwrap.wrap(" ".join(desc_raw.split()), width=92)
           desc_line_1 = esc(wrapped_desc[0]) if len(wrapped_desc) >= 1 else ""
-          desc_line_2 = esc(clip(wrapped_desc[1], 90)) if len(wrapped_desc) >= 2 else ""
+          if len(wrapped_desc) == 2:
+              desc_line_2 = esc(wrapped_desc[1])
+          elif len(wrapped_desc) > 2:
+              desc_line_2 = esc(clip(wrapped_desc[1] + " " + wrapped_desc[2], 92))
+          else:
+              desc_line_2 = ""
 
           sha_safe = esc(sha_raw)
           msg_safe = esc(clip(first_line, 62))
           date_safe = esc(date_raw)
 
-          svg_content = f'''<svg width="100%" viewBox="0 0 900 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+          # 2. Buscar telemetria WakaTime (Last 7 Days)
+          wk_data = {}
+          if waka_key:
+              try:
+                  waka_token = base64.b64encode(f"{waka_key}:".encode("utf-8")).decode("ascii")
+                  waka_headers = {
+                      "Authorization": f"Basic {waka_token}",
+                      "Accept": "application/json",
+                      "User-Agent": "DevP3try-Active-Workbench-SVG",
+                  }
+                  payload = fetch_json("https://wakatime.com/api/v1/users/current/stats/last_7_days", waka_headers)
+                  wk_data = payload.get("data", {})
+              except Exception:
+                  wk_data = {}
+
+          total_str = esc(clip(
+              wk_data.get("human_readable_total_including_other_language")
+              or wk_data.get("human_readable_total")
+              or "0 mins",
+              22,
+          ))
+          avg_str = esc(clip(
+              wk_data.get("human_readable_daily_average_including_other_language")
+              or wk_data.get("human_readable_daily_average")
+              or "0 mins",
+              18,
+          ))
+
+          best_day = wk_data.get("best_day") or {}
+          best_date_raw = best_day.get("date", "")
+          if best_date_raw:
+              try:
+                  best_date = datetime.strptime(best_date_raw, "%Y-%m-%d").strftime("%b %d, %Y")
+              except ValueError:
+                  best_date = best_date_raw
+          else:
+              best_date = "—"
+          best_text = clip(best_day.get("text", "—"), 20)
+
+          top_editor = clip((wk_data.get("editors") or [{}])[0].get("name", "—"), 18)
+          top_os = clip((wk_data.get("operating_systems") or [{}])[0].get("name", "—"), 18)
+          active_days = wk_data.get("days_minus_holidays", 0)
+
+          langs = [l for l in wk_data.get("languages", []) if l.get("percent", 0) > 0][:4]
+          rows_svg = []
+          if langs:
+              for idx, item in enumerate(langs):
+                  y = 244 + idx * 27
+                  color = PALETTE[idx % len(PALETTE)]
+                  name = esc(clip(item.get("name", "Other"), 18))
+                  t_txt = esc(clip(item.get("text", ""), 18))
+                  pct = float(item.get("percent", 0.0))
+                  bar_w = max(4, round((min(pct, 100.0) / 100.0) * 245, 1))
+
+                  rows_svg.append(f'''
+                    <text x="28" y="{y}" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">{name}</text>
+                    <rect x="168" y="{y - 9}" width="245" height="9" rx="4.5" fill="#1C1915"/>
+                    <rect x="168" y="{y - 9}" width="{bar_w}" height="9" rx="4.5" fill="{color}"/>
+                    <text x="425" y="{y}" fill="{color}" class="mono" font-size="11" font-weight="700">{pct:.1f}%</text>
+                    <text x="585" y="{y}" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">{t_txt}</text>
+                  ''')
+          else:
+              rows_svg.append('''
+                <text x="28" y="286" fill="#8A8173" class="mono" font-size="11.5">
+                  No coding sessions logged in the last 7 days.
+                </text>
+              ''')
+
+          svg_content = f'''<svg width="100%" viewBox="0 0 900 355" fill="none" xmlns="http://www.w3.org/2000/svg">
             <defs>
-              <radialGradient id="activeGlow" cx="92%" cy="15%" r="55%">
+              <radialGradient id="workbenchGlow" cx="92%" cy="10%" r="60%">
                 <stop offset="0%" stop-color="#D67A4B" stop-opacity="0.14"/>
-                <stop offset="60%" stop-color="#D4B974" stop-opacity="0.04"/>
+                <stop offset="55%" stop-color="#D4B974" stop-opacity="0.04"/>
                 <stop offset="100%" stop-color="#12100E" stop-opacity="0"/>
               </radialGradient>
               <style>
@@ -124,55 +207,86 @@ jobs:
               </style>
             </defs>
 
-            <!-- Base do Card -->
-            <rect x="1" y="1" width="898" height="188" rx="12" fill="#12100E" stroke="#26221D" stroke-width="1.2"/>
-            <rect x="1" y="1" width="898" height="188" rx="12" fill="url(#activeGlow)"/>
+            <!-- Base Única do Card -->
+            <rect x="1" y="1" width="898" height="353" rx="12" fill="#12100E" stroke="#26221D" stroke-width="1.2"/>
+            <rect x="1" y="1" width="898" height="353" rx="12" fill="url(#workbenchGlow)"/>
 
             <!-- Segmentos de Borda Destacada -->
-            <path d="M 1 26 L 1 13 Q 1 1 13 1 L 195 1" stroke="#D67A4B" stroke-width="2" stroke-linecap="round"/>
-            <path d="M 705 189 L 887 189 Q 899 189 899 177 L 899 152" stroke="#D4B974" stroke-width="2" stroke-linecap="round"/>
+            <path d="M 1 26 L 1 13 Q 1 1 13 1 L 205 1" stroke="#D67A4B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M 695 354 L 887 354 Q 899 354 899 342 L 899 316" stroke="#D4B974" stroke-width="2" stroke-linecap="round"/>
 
-            <!-- Cabeçalho de Status -->
+            <!-- BLOCO SUPERIOR: ACTIVE BUILD -->
             <circle cx="33" cy="28" r="4" fill="#6BB37B" class="live-dot"/>
             <text x="45" y="32" fill="#8A8173" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.2">
               ACTIVE_BUILD // LATEST PUSHED REPOSITORY
             </text>
 
-            <!-- Pílula Dinâmica de Linguagem -->
             <rect x="{lang_pill_x}" y="16" width="{lang_pill_w}" height="22" rx="6" fill="#181512" stroke="#D4B974" stroke-opacity="0.4"/>
             <circle cx="{lang_pill_x + 13}" cy="27" r="3" fill="#D4B974"/>
             <text x="{lang_pill_x + 23}" y="31" fill="#EAE3D2" class="mono" font-size="11" font-weight="600">{lang_safe}</text>
 
-            <!-- Nome do Repositório -->
-            <text x="28" y="69" fill="#D67A4B" class="mono" font-size="22" font-weight="700">❯</text>
-            <text x="48" y="69" fill="#EAE3D2" class="sans" font-size="24" font-weight="800" letter-spacing="-0.4">{title_safe}</text>
+            <text x="28" y="68" fill="#D67A4B" class="mono" font-size="22" font-weight="700">❯</text>
+            <text x="48" y="68" fill="#EAE3D2" class="sans" font-size="24" font-weight="800" letter-spacing="-0.4">{title_safe}</text>
 
-            <!-- CTA Direita -->
-            <text x="842" y="65" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1">VIEW REPO</text>
+            <text x="842" y="64" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1">VIEW REPO</text>
             <g class="arrow-move" stroke="#D67A4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="849" y1="61" x2="871" y2="61"/>
-              <polyline points="865 56 871 61 865 66"/>
+              <line x1="849" y1="60" x2="871" y2="60"/>
+              <polyline points="865 55 871 60 865 65"/>
             </g>
 
-            <!-- Descrição (até 2 linhas) -->
-            <text x="28" y="96" fill="#9E9585" class="sans" font-size="13">{desc_line_1}</text>
-            <text x="28" y="115" fill="#9E9585" class="sans" font-size="13">{desc_line_2}</text>
+            <text x="28" y="95" fill="#9E9585" class="sans" font-size="13">{desc_line_1}</text>
+            <text x="28" y="114" fill="#9E9585" class="sans" font-size="13">{desc_line_2}</text>
 
-            <!-- Barra Inferior do Último Commit -->
-            <rect x="28" y="138" width="844" height="32" rx="6" fill="#181512" stroke="#221E19" stroke-width="1"/>
-            <rect x="36" y="144" width="54" height="20" rx="4" fill="#221E19"/>
-            <text x="63" y="157.5" text-anchor="middle" fill="#D4B974" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6">COMMIT</text>
+            <!-- Barra do Último Commit -->
+            <rect x="28" y="134" width="844" height="32" rx="6" fill="#181512" stroke="#221E19" stroke-width="1"/>
+            <rect x="36" y="140" width="54" height="20" rx="4" fill="#221E19"/>
+            <text x="63" y="153.5" text-anchor="middle" fill="#D4B974" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6">COMMIT</text>
 
-            <text x="100" y="158" fill="#D67A4B" class="mono" font-size="11.5" font-weight="700">{sha_safe}</text>
-            <text x="155" y="158" fill="#575046" class="mono" font-size="11.5">•</text>
-            <text x="167" y="158" fill="#EAE3D2" class="mono" font-size="11.5">{msg_safe}</text>
+            <text x="100" y="154" fill="#D67A4B" class="mono" font-size="11.5" font-weight="700">{sha_safe}</text>
+            <text x="155" y="154" fill="#575046" class="mono" font-size="11.5">•</text>
+            <text x="167" y="154" fill="#EAE3D2" class="mono" font-size="11.5">{msg_safe}</text>
 
-            <text x="860" y="158" text-anchor="end" fill="#8A8173" class="mono" font-size="11">{date_safe}</text>
+            <text x="860" y="154" text-anchor="end" fill="#8A8173" class="mono" font-size="11">{date_safe}</text>
+
+            <!-- DIVISÓRIA INTERNA -->
+            <line x1="28" y1="184" x2="872" y2="184" stroke="#26221D" stroke-width="1"/>
+
+            <!-- BLOCO INFERIOR: WAKATIME LAST 7 DAYS -->
+            <text x="28" y="213" fill="#D67A4B" class="mono" font-size="11" font-weight="700" letter-spacing="1.2">
+              ❯ WAKATIME // LAST 7 DAYS CODING TELEMETRY
+            </text>
+
+            <rect x="556" y="197" width="174" height="22" rx="6" fill="#181512" stroke="#26221D"/>
+            <text x="643" y="211.5" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="10.5" font-weight="600">
+              7D TOTAL: <tspan fill="#D67A4B">{total_str}</tspan>
+            </text>
+
+            <rect x="738" y="197" width="134" height="22" rx="6" fill="#181512" stroke="#26221D"/>
+            <text x="805" y="211.5" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="10.5" font-weight="600">
+              AVG: <tspan fill="#D4B974">{avg_str}</tspan>
+            </text>
+
+            {"".join(rows_svg)}
+
+            <!-- Painel Resumo da Semana -->
+            <rect x="610" y="230" width="262" height="106" rx="8" fill="#181512" stroke="#221E19" stroke-width="1"/>
+
+            <text x="626" y="250" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">PEAK DAY</text>
+            <text x="856" y="250" text-anchor="end" fill="#D4B974" class="mono" font-size="10.5" font-weight="700">{esc(best_text)}</text>
+            <text x="626" y="266" fill="#EAE3D2" class="mono" font-size="11">{esc(best_date)}</text>
+
+            <line x1="626" y1="277" x2="856" y2="277" stroke="#221E19" stroke-width="1"/>
+
+            <text x="626" y="296" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">ACTIVE DAYS</text>
+            <text x="856" y="296" text-anchor="end" fill="#6BB37B" class="mono" font-size="11" font-weight="700">{esc(active_days)} / 7 days</text>
+
+            <text x="626" y="318" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">WORKSPACE</text>
+            <text x="856" y="318" text-anchor="end" fill="#EAE3D2" class="mono" font-size="10.5">{esc(top_editor)} • {esc(top_os)}</text>
           </svg>
           '''
 
           os.makedirs("assets", exist_ok=True)
-          with open("assets/active-build.svg", "w", encoding="utf-8") as f:
+          with open("assets/active-workbench.svg", "w", encoding="utf-8") as f:
               f.write(svg_content)
 
           with open("README.md", "r", encoding="utf-8") as f:
@@ -181,7 +295,7 @@ jobs:
           snippet = (
               f'<p align="center">\n'
               f'  <a href="{esc(repo_url)}">\n'
-              f'    <img src="assets/active-build.svg" width="100%" alt="Active Build: {esc(repo_name_raw)}" />\n'
+              f'    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench: {esc(repo_name_raw)}" />\n'
               f'  </a>\n'
               f'</p>'
           )
@@ -193,9 +307,10 @@ jobs:
               f.write(updated_readme)
           EOF
 
-      - name: Commit and push updated SVG and README
+      - name: Commit and push updated workbench SVG and README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/active-build.svg README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update active build svg card" && git push)
+          git rm -f --ignore-unmatch assets/active-build.svg assets/wakatime-weekly.svg
+          git add assets/active-workbench.svg README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update unified active workbench svg" && git push)
