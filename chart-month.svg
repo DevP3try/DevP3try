@@ -3,9 +3,9 @@
 <text x="26" y="34" font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#EAECEF">DEVP3TRY · COMMITS<tspan fill="#6E7887" font-weight="500" letter-spacing="0.6">  1D · DEC 2026</tspan></text>
 <text x="26" y="70" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="32" font-weight="800" fill="#F6465D" letter-spacing="-0.5">0</text>
 <rect x="60" y="50" width="116" height="24" rx="6" fill="#F6465D" opacity="0.14"/>
-<text x="118" y="66" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#F6465D">-25 (-100.0%)</text>
-<text x="844" y="34" text-anchor="end" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.3"><tspan fill="#6E7887">O</tspan> <tspan fill="#F6465D">25</tspan>  <tspan fill="#6E7887">H</tspan> <tspan fill="#F6465D">25</tspan>  <tspan fill="#6E7887">L</tspan> <tspan fill="#F6465D">0</tspan>  <tspan fill="#6E7887">C</tspan> <tspan fill="#F6465D">0</tspan></text>
-<text x="844" y="54" text-anchor="end" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.3"><tspan fill="#6E7887">MTD</tspan> <tspan fill="#EAECEF">57</tspan>  <tspan fill="#6E7887">CANDLES</tspan> <tspan fill="#EAECEF">4</tspan></text>
+<text x="118" y="66" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="12" font-weight="700" fill="#F6465D">-27 (-100.0%)</text>
+<text x="844" y="34" text-anchor="end" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.3"><tspan fill="#6E7887">O</tspan> <tspan fill="#F6465D">27</tspan>  <tspan fill="#6E7887">H</tspan> <tspan fill="#F6465D">27</tspan>  <tspan fill="#6E7887">L</tspan> <tspan fill="#F6465D">0</tspan>  <tspan fill="#6E7887">C</tspan> <tspan fill="#F6465D">0</tspan></text>
+<text x="844" y="54" text-anchor="end" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="11" letter-spacing="0.3"><tspan fill="#6E7887">MTD</tspan> <tspan fill="#EAECEF">59</tspan>  <tspan fill="#6E7887">CANDLES</tspan> <tspan fill="#EAECEF">4</tspan></text>
 <line x1="18" y1="82" x2="902" y2="82" stroke="#1B2130" stroke-width="1"/>
 <text x="437.0" y="222.0" text-anchor="middle" font-family="ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" font-size="38" font-weight="800" letter-spacing="6" fill="#EAECEF" opacity="0.035">DEVP3TRY</text>
 <line x1="18" y1="271.0" x2="856" y2="271.0" stroke="#161C26" stroke-width="1"/>
@@ -24,14 +24,14 @@
 <rect x="116.2" y="119.8" width="13.0" height="212.2" rx="1" fill="#0ECB81"/>
 <line x1="332.2" y1="119.8" x2="332.2" y2="301.7" stroke="#F6465D" stroke-width="1"/>
 <rect x="325.8" y="119.8" width="13.0" height="181.9" rx="1" fill="#F6465D"/>
-<line x1="541.8" y1="142.6" x2="541.8" y2="301.7" stroke="#0ECB81" stroke-width="1"/>
-<rect x="535.2" y="142.6" width="13.0" height="159.1" rx="1" fill="#0ECB81"/>
-<line x1="751.2" y1="142.6" x2="751.2" y2="332.0" stroke="#F6465D" stroke-width="1"/>
-<rect x="744.8" y="142.6" width="13.0" height="189.4" rx="1" fill="#F6465D"/>
+<line x1="541.8" y1="127.4" x2="541.8" y2="301.7" stroke="#0ECB81" stroke-width="1"/>
+<rect x="535.2" y="127.4" width="13.0" height="174.3" rx="1" fill="#0ECB81"/>
+<line x1="751.2" y1="127.4" x2="751.2" y2="332.0" stroke="#F6465D" stroke-width="1"/>
+<rect x="744.8" y="127.4" width="13.0" height="204.6" rx="1" fill="#F6465D"/>
 <text x="26" y="355" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="0.5" fill="#6E7887">VOL <tspan fill="#F6465D">0</tspan></text>
 <rect x="116.2" y="360.0" width="13.0" height="40.0" rx="1" fill="#0ECB81" opacity="0.42"/>
 <rect x="325.8" y="394.3" width="13.0" height="5.7" rx="1" fill="#F6465D" opacity="0.42"/>
-<rect x="535.2" y="364.3" width="13.0" height="35.7" rx="1" fill="#0ECB81" opacity="0.42"/>
+<rect x="535.2" y="361.4" width="13.0" height="38.6" rx="1" fill="#0ECB81" opacity="0.42"/>
 <rect x="744.8" y="400.0" width="13.0" height="1.0" rx="1" fill="#F6465D" opacity="0.42"/>
 <text x="122.8" y="418" text-anchor="middle" font-family="ui-monospace,'SF Mono',SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#6E7887">01</text>
 </svg>
