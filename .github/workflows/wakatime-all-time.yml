@@ -106,15 +106,18 @@ jobs:
           total_core_secs = sum(buckets.values())
           sorted_items = sorted(buckets.items(), key=lambda kv: kv[1], reverse=True)
 
-          lines = ["💬 Core Languages (All-Time):"]
+          rows = []
           for label, secs in sorted_items:
               pct = (secs / total_core_secs * 100.0) if total_core_secs > 0 else 0.0
               filled = round((pct / 100.0) * 25)
               bar = "█" * filled + "░" * (25 - filled)
               dur = format_duration(secs)
-              lines.append(f"{label:<16} {dur:<19} {bar}  {pct:6.2f}%")
 
-          block = "```text\n" + "\n".join(lines) + "\n```"
+              col_lang = f"{label:<12}".replace(" ", "&nbsp;")
+              col_stat = f"{pct:6.2f}% • {dur:<15}".replace(" ", "&nbsp;")
+              rows.append(f"    <kbd>{col_lang}</kbd> <code>{bar}</code> <code>{col_stat}</code>")
+
+          block = "  <p>\n" + "<br />\n".join(rows) + "\n  </p>"
 
           with open("README.md", "r", encoding="utf-8") as f:
               readme = f.read()

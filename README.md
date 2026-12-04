@@ -103,15 +103,14 @@
 
 <!--START_SECTION:waka_all_time-->
 
-```text
-💬 Core Languages (All-Time):
-Python           15 mins             █████████████░░░░░░░░░░░░   53.91%
-Java             13 mins             ████████████░░░░░░░░░░░░░   46.09%
-C                0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
-C#               0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
-Web Stacks       0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
-SQL              0 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    0.00%
-```
+  <p>
+    <kbd>Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>█████████████░░░░░░░░░░░░</code> <code>&nbsp;53.91%&nbsp;•&nbsp;15&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>Java&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>████████████░░░░░░░░░░░░░</code> <code>&nbsp;46.09%&nbsp;•&nbsp;13&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>C#&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>Web&nbsp;Stacks&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>SQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
+  </p>
 
 <!--END_SECTION:waka_all_time-->
 <p>
