@@ -102,16 +102,15 @@
   <h4><code>❯ CORE_TOOLKIT // Stack, OS &amp; All-Time Telemetry</code></h4>
 
   <p>
+    <!--START_SECTION:waka_all_time-->
+
+    <!--END_SECTION:waka_all_time-->
+  </p>
+  <p>
     <a href="https://skillicons.dev">
       <img src="https://skillicons.dev/icons?i=python,java,c,cs,lua,kotlin,html,css,js,sqlite,linux,windows,git,vscode,eclipse&perline=5" width="44%" alt="Curated Stack" />
     </a>
-    &nbsp;&nbsp;
-    <!-- Substitua pela URL .svg gerada em wakatime.com/share/embed (Languages / All Time / Dark) -->
-    <div align="center">
-      <img src="assets/wakatime-all-time.svg" width="100%" alt="WakaTime All-Time Languages" />
-    </div>
   </p>
-
   <p>
     <sub>
       <b>Core:</b> Python • Java • C • SQL • HTML/CSS/JS</br>

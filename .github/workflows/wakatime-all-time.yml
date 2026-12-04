@@ -1,0 +1,135 @@
+name: Update WakaTime All-Time Text
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/wakatime-all-time.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-wakatime-text:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch WakaTime All-Time stats and update README
+        env:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+        run: |
+          python3 << 'EOF'
+          import base64
+          import json
+          import os
+          import re
+          import urllib.request
+
+          api_key = os.environ.get("WAKATIME_API_KEY", "").strip()
+          if not api_key:
+              raise RuntimeError("Secret WAKATIME_API_KEY nao encontrada no repositorio.")
+
+          token = base64.b64encode(f"{api_key}:".encode("utf-8")).decode("ascii")
+          headers = {
+              "Authorization": f"Basic {token}",
+              "Accept": "application/json",
+              "User-Agent": "DevP3try-WakaTime-Text-Updater",
+          }
+
+          req = urllib.request.Request(
+              "https://wakatime.com/api/v1/users/current/stats/all_time",
+              headers=headers,
+          )
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              payload = json.loads(resp.read().decode("utf-8"))
+
+          raw_langs = payload.get("data", {}).get("languages", [])
+
+          WEB_NAMES = {
+              "html", "css", "scss", "sass", "less",
+              "javascript", "typescript", "jsx", "tsx",
+              "vue", "svelte", "astro",
+          }
+          SQL_NAMES = {
+              "sql", "sqlite", "postgresql", "mysql",
+              "plsql", "tsql", "mariadb",
+          }
+
+          buckets = {
+              "Python": 0.0,
+              "Java": 0.0,
+              "C": 0.0,
+              "C#": 0.0,
+              "Web Stacks": 0.0,
+              "SQL": 0.0,
+          }
+
+          for item in raw_langs:
+              name = (item.get("name") or "").strip().lower()
+              secs = float(item.get("total_seconds") or 0.0)
+              if secs <= 0:
+                  continue
+
+              if name == "python":
+                  buckets["Python"] += secs
+              elif name == "java":
+                  buckets["Java"] += secs
+              elif name == "c":
+                  buckets["C"] += secs
+              elif name in {"c#", "csharp"}:
+                  buckets["C#"] += secs
+              elif name in WEB_NAMES:
+                  buckets["Web Stacks"] += secs
+              elif name in SQL_NAMES:
+                  buckets["SQL"] += secs
+
+          def format_duration(seconds):
+              total_mins = int(round(seconds / 60.0))
+              hrs = total_mins // 60
+              mins = total_mins % 60
+              if hrs > 0 and mins > 0:
+                  h_lbl = "hr" if hrs == 1 else "hrs"
+                  m_lbl = "min" if mins == 1 else "mins"
+                  return f"{hrs} {h_lbl} {mins} {m_lbl}"
+              if hrs > 0:
+                  h_lbl = "hr" if hrs == 1 else "hrs"
+                  return f"{hrs} {h_lbl}"
+              m_lbl = "min" if mins == 1 else "mins"
+              return f"{mins} {m_lbl}"
+
+          total_core_secs = sum(buckets.values())
+          sorted_items = sorted(buckets.items(), key=lambda kv: kv[1], reverse=True)
+
+          lines = ["💬 Core Languages (All-Time):"]
+          for label, secs in sorted_items:
+              pct = (secs / total_core_secs * 100.0) if total_core_secs > 0 else 0.0
+              filled = round((pct / 100.0) * 25)
+              bar = "█" * filled + "░" * (25 - filled)
+              dur = format_duration(secs)
+              lines.append(f"{label:<16} {dur:<19} {bar}  {pct:6.2f}%")
+
+          block = "```text\n" + "\n".join(lines) + "\n```"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              readme = f.read()
+
+          pattern = r"(<!--START_SECTION:waka_all_time-->)(.*?)(<!--END_SECTION:waka_all_time-->)"
+          updated = re.sub(pattern, f"\\1\n{block}\n\\3", readme, flags=re.DOTALL)
+
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(updated)
+          EOF
+
+      - name: Commit and push updated README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -f --ignore-unmatch assets/wakatime-telemetry.svg assets/wakatime-all-time.svg
+          git add README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update wakatime all-time core languages" && git push)
