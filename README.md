@@ -32,13 +32,13 @@
 <tr>
 <td width="50%" valign="top">
   <p align="center">
-    <img src="https://img.shields.io/badge/🇺🇸_INTERNATIONAL_IT_EXPERIENCE_•_BLUE_SKY_HOME_REMODELING_(USA)-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="International IT Experience" />
+    <img src="https://img.shields.io/badge/🇺🇸_REMOTE_IT_OPERATIONS_•_BLUE_SKY_HOME_REMODELING_(USA)-181512?style=for-the-badge&labelColor=181512&color=D4B974" alt="Remote IT Operations - Blue Sky Home Remodeling (USA)" />
   </p>
-  <p align="center"><b>IT &amp; Digital Operations Lead • Lived &amp; Worked in the United States (~6 Months)</b></p>
+  <p align="center"><b>IT &amp; Digital Operations Lead (Remote from Brazil) • Lived in the USA (~6 Months)</b></p>
   <ul>
-    <li><b>Infrastructure &amp; Workspace Architecture:</b> Configured and administered the entire <b>Google Workspace</b> environment, domain settings, internal employee communications, and CRM workflows.</li>
+    <li><b>Infrastructure &amp; Workspace Architecture:</b> Remotely configured and administered the entire <b>Google Workspace</b> environment, domain settings, internal communications, and CRM workflows for a US-based company.</li>
     <li><b>Web &amp; Operational Systems:</b> Managed the company's website and designed structured operational spreadsheets to streamline internal tracking and daily operations.</li>
-    <li><b>Cross-Team Coordination:</b> Acted as the technical bridge working alongside outsourced marketing and technology teams to align business goals with execution.</li>
+    <li><b>Cross-Border Team Coordination:</b> Applied prior ~6-month US living experience and English fluency to act as the technical bridge working alongside outsourced marketing and technology teams.</li>
   </ul>
 </td>
 <td width="50%" valign="top">
