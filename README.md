@@ -147,11 +147,11 @@
 <!--START_SECTION:waka_all_time-->
 
   <h3>
-    <kbd>Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>██████████████████░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;50.45%&nbsp;•&nbsp;31&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>C#&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>██████████░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;28.59%&nbsp;•&nbsp;17&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>Java&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;20.95%&nbsp;•&nbsp;13&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>Web&nbsp;Stacks&nbsp;&nbsp;&nbsp;</kbd> <code>████████████████░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;44.83%&nbsp;•&nbsp;55&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>██████████░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;27.25%&nbsp;•&nbsp;34&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>C#&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;17.53%&nbsp;•&nbsp;22&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
+    <kbd>Java&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;10.39%&nbsp;•&nbsp;13&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
     <kbd>C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>Web&nbsp;Stacks&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
     <kbd>SQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
   </h3>
 
