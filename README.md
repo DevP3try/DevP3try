@@ -129,8 +129,8 @@
   <img src="https://img.shields.io/badge/%EF%BC%8B_EXPAND_ARCHIVE-Explore_More_Projects,_Utilities_%26_Technical_Takeaways-181512?style=for-the-badge&labelColor=D67A4B" alt="Explore more projects, utilities and technical takeaways" align="absmiddle" />
   </summary>
   </br>
-  <a href="https://github.com/DevP3try">
-    <img src="assets/compact-dns-switcher.svg" width="100%" alt="App-Scoped DNS Switcher" />
+  <a href="https://github.com/DevP3try/JJMC">
+    <img src="assets/card-jjmc.svg" width="100%" alt="JJMC — Transparent Proxy Router" />
   </a>
   <a href="https://github.com/DevP3try">
     <img src="assets/compact-sort-benchmark.svg" width="100%" alt="Sorting Algorithms Benchmark" />
