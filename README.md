@@ -181,8 +181,8 @@
 <!--START_SECTION:active_project-->
 
 <p align="center">
-  <a href="https://github.com/DevP3try/APS_SORTS_PERFORMANCE">
-    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench: APS_SORTS_PERFORMANCE" />
+  <a href="https://github.com/DevP3try/opencode-ollama-cluster">
+    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench: opencode-ollama-cluster" />
   </a>
 </p>
 
