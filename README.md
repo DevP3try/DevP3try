@@ -119,8 +119,8 @@
   <a href="https://github.com/DevP3try">
     <img src="assets/card-ai-cluster.svg" width="49.3%" alt="Local AI Cluster" />
   </a>
-  <a href="https://github.com/DevP3try">
-    <img src="assets/card-sql-dao.svg" width="49.3%" alt="SQL & DAO Core" />
+  <a href="https://github.com/DevP3try/APS_SORTS_PERFORMANCE">
+    <img src="assets/card-sorts.svg" width="100%" alt="APS_SORTS_PERFORMANCE — Sorting Benchmark" />
   </a>
 </p>
 
