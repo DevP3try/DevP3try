@@ -48,19 +48,19 @@
     <polyline points="865 55 871 60 865 65"/>
   </g>
 
-  <text x="28" y="95" fill="#9E9585" class="sans" font-size="13">O JJMC é um utilitário avançado e leve escrito em Python que permite rotear o tráfego do</text>
-  <text x="28" y="114" fill="#9E9585" class="sans" font-size="13">aplicativo Discord através de proxies (HTTP/SOCKS) de forma transparente. Projetado inicial…</text>
+  <text x="28" y="95" fill="#9E9585" class="sans" font-size="13">Lightweight Python utility that transparently redirects Discord desktop traffic through HTTP</text>
+  <text x="28" y="114" fill="#9E9585" class="sans" font-size="13">and SOCKS4/5 proxies.</text>
 
   <!-- Barra do Último Commit -->
   <rect x="28" y="134" width="844" height="32" rx="6" fill="#181512" stroke="#221E19" stroke-width="1"/>
   <rect x="36" y="140" width="54" height="20" rx="4" fill="#221E19"/>
   <text x="63" y="153.5" text-anchor="middle" fill="#D4B974" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6">COMMIT</text>
 
-  <text x="100" y="154" fill="#D67A4B" class="mono" font-size="11.5" font-weight="700">940c2ac</text>
+  <text x="100" y="154" fill="#D67A4B" class="mono" font-size="11.5" font-weight="700">d0d2cfb</text>
   <text x="155" y="154" fill="#575046" class="mono" font-size="11.5">•</text>
-  <text x="167" y="154" fill="#EAE3D2" class="mono" font-size="11.5">Add auto-start feature and update README.md to reflect new fu…</text>
+  <text x="167" y="154" fill="#EAE3D2" class="mono" font-size="11.5">fix: update banner.svg dimensions and styles for improved lay…</text>
 
-  <text x="860" y="154" text-anchor="end" fill="#8A8173" class="mono" font-size="11">Aug 25, 2026</text>
+  <text x="860" y="154" text-anchor="end" fill="#8A8173" class="mono" font-size="11">Dec 07, 2026</text>
 
   <!-- DIVISÓRIA INTERNA -->
   <line x1="28" y1="184" x2="872" y2="184" stroke="#26221D" stroke-width="1"/>
