@@ -26,6 +26,7 @@ jobs:
         run: |
           python3 << 'EOF'
           import base64
+          from datetime import date, datetime, timedelta, timezone
           import json
           import os
           import re
@@ -41,15 +42,6 @@ jobs:
               "Accept": "application/json",
               "User-Agent": "DevP3try-WakaTime-Text-Updater",
           }
-
-          req = urllib.request.Request(
-              "https://wakatime.com/api/v1/users/current/stats/all_time",
-              headers=headers,
-          )
-          with urllib.request.urlopen(req, timeout=20) as resp:
-              payload = json.loads(resp.read().decode("utf-8"))
-
-          raw_langs = payload.get("data", {}).get("languages", [])
 
           WEB_NAMES = {
               "html", "css", "scss", "sass", "less",
@@ -70,24 +62,42 @@ jobs:
               "SQL": 0.0,
           }
 
-          for item in raw_langs:
-              name = (item.get("name") or "").strip().lower()
-              secs = float(item.get("total_seconds") or 0.0)
-              if secs <= 0:
-                  continue
+          tz_br = timezone(timedelta(hours=-3))
+          start_date = date(2026, 12, 1)
+          end_date = max(start_date, datetime.now(tz_br).date())
 
-              if name == "python":
-                  buckets["Python"] += secs
-              elif name == "java":
-                  buckets["Java"] += secs
-              elif name == "c":
-                  buckets["C"] += secs
-              elif name in {"c#", "csharp"}:
-                  buckets["C#"] += secs
-              elif name in WEB_NAMES:
-                  buckets["Web Stacks"] += secs
-              elif name in SQL_NAMES:
-                  buckets["SQL"] += secs
+          cur = start_date
+          while cur <= end_date:
+              chunk_end = min(cur + timedelta(days=13), end_date)
+              url = (
+                  "https://wakatime.com/api/v1/users/current/summaries"
+                  f"?start={cur.isoformat()}&end={chunk_end.isoformat()}"
+              )
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  payload = json.loads(resp.read().decode("utf-8"))
+
+              for day in payload.get("data", []):
+                  for item in day.get("languages", []):
+                      name = (item.get("name") or "").strip().lower()
+                      secs = float(item.get("total_seconds") or 0.0)
+                      if secs <= 0:
+                          continue
+
+                      if name == "python":
+                          buckets["Python"] += secs
+                      elif name == "java":
+                          buckets["Java"] += secs
+                      elif name == "c":
+                          buckets["C"] += secs
+                      elif name in {"c#", "csharp"}:
+                          buckets["C#"] += secs
+                      elif name in WEB_NAMES:
+                          buckets["Web Stacks"] += secs
+                      elif name in SQL_NAMES:
+                          buckets["SQL"] += secs
+
+              cur = chunk_end + timedelta(days=1)
 
           def format_duration(seconds):
               total_mins = int(round(seconds / 60.0))
@@ -107,12 +117,14 @@ jobs:
           total_core_secs = sum(buckets.values())
           sorted_items = sorted(buckets.items(), key=lambda kv: kv[1], reverse=True)
 
+          print(f"Periodo consultado: {start_date.isoformat()} -> {end_date.isoformat()}")
           rows = []
           for label, secs in sorted_items:
               pct = (secs / total_core_secs * 100.0) if total_core_secs > 0 else 0.0
               filled = round((pct / 100.0) * BAR_LEN)
               bar = "█" * filled + "░" * (BAR_LEN - filled)
               dur = format_duration(secs)
+              print(f"  {label}: {secs:.1f}s ({pct:.2f}% • {dur})")
 
               col_lang = f"{label:<13}".replace(" ", "&nbsp;")
               col_stat = f"{pct:6.2f}% • {dur:<15}".replace(" ", "&nbsp;")
@@ -124,7 +136,9 @@ jobs:
               readme = f.read()
 
           pattern = r"(<!--START_SECTION:waka_all_time-->)(.*?)(<!--END_SECTION:waka_all_time-->)"
-          updated = re.sub(pattern, f"\\1\n\n{block}\n\n\\3", readme, flags=re.DOTALL)
+          updated, count = re.subn(pattern, f"\\1\n\n{block}\n\n\\3", readme, flags=re.DOTALL)
+          if count == 0:
+              raise RuntimeError("Marcadores <!--START_SECTION:waka_all_time--> nao encontrados no README.md")
 
           with open("README.md", "w", encoding="utf-8") as f:
               f.write(updated)
@@ -135,4 +149,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update wakatime all-time core languages" && git push)
+          if git diff --staged --quiet; then
+            echo "Nenhuma alteracao nas metricas do WakaTime."
+          else
+            git commit -m "chore: update wakatime all-time core languages"
+            git pull --rebase origin main
+            git push
+          fi
