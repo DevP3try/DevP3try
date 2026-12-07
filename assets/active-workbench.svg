@@ -72,36 +72,36 @@
 
   <rect x="556" y="197" width="174" height="22" rx="6" fill="#181512" stroke="#26221D"/>
   <text x="643" y="211.5" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="10.5" font-weight="600">
-    7D TOTAL: <tspan fill="#D67A4B">10 hrs 45 mins</tspan>
+    7D TOTAL: <tspan fill="#D67A4B">11 hrs 2 mins</tspan>
   </text>
 
   <rect x="738" y="197" width="134" height="22" rx="6" fill="#181512" stroke="#26221D"/>
   <text x="805" y="211.5" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="10.5" font-weight="600">
-    AVG: <tspan fill="#D4B974">2 hrs 9 mins</tspan>
+    AVG: <tspan fill="#D4B974">1 hr 50 mins</tspan>
   </text>
 
   
           <text x="28" y="244" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Markdown</text>
           <rect x="168" y="235" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="235" width="128.6" height="9" rx="4.5" fill="#D4B974"/>
-          <text x="425" y="244" fill="#D4B974" class="mono" font-size="11" font-weight="700">52.5%</text>
+          <rect x="168" y="235" width="125.3" height="9" rx="4.5" fill="#D4B974"/>
+          <text x="425" y="244" fill="#D4B974" class="mono" font-size="11" font-weight="700">51.2%</text>
           <text x="585" y="244" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">5 hrs 38 mins</text>
         
           <text x="28" y="271" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Other</text>
           <rect x="168" y="262" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="262" width="95.5" height="9" rx="4.5" fill="#D67A4B"/>
-          <text x="425" y="271" fill="#D67A4B" class="mono" font-size="11" font-weight="700">39.0%</text>
-          <text x="585" y="271" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">4 hrs 11 mins</text>
+          <rect x="168" y="262" width="99.2" height="9" rx="4.5" fill="#D67A4B"/>
+          <text x="425" y="271" fill="#D67A4B" class="mono" font-size="11" font-weight="700">40.5%</text>
+          <text x="585" y="271" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">4 hrs 28 mins</text>
         
           <text x="28" y="298" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Python</text>
           <rect x="168" y="289" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="289" width="5.8" height="9" rx="4.5" fill="#6BB37B"/>
-          <text x="425" y="298" fill="#6BB37B" class="mono" font-size="11" font-weight="700">2.4%</text>
+          <rect x="168" y="289" width="5.6" height="9" rx="4.5" fill="#6BB37B"/>
+          <text x="425" y="298" fill="#6BB37B" class="mono" font-size="11" font-weight="700">2.3%</text>
           <text x="585" y="298" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">15 mins</text>
         
           <text x="28" y="325" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Image (svg)</text>
           <rect x="168" y="316" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="316" width="5.2" height="9" rx="4.5" fill="#9B8FB2"/>
+          <rect x="168" y="316" width="5.1" height="9" rx="4.5" fill="#9B8FB2"/>
           <text x="425" y="325" fill="#9B8FB2" class="mono" font-size="11" font-weight="700">2.1%</text>
           <text x="585" y="325" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">13 mins</text>
         
@@ -116,7 +116,7 @@
   <line x1="626" y1="277" x2="856" y2="277" stroke="#221E19" stroke-width="1"/>
 
   <text x="626" y="296" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">ACTIVE DAYS</text>
-  <text x="856" y="296" text-anchor="end" fill="#6BB37B" class="mono" font-size="11" font-weight="700">5 / 7 days</text>
+  <text x="856" y="296" text-anchor="end" fill="#6BB37B" class="mono" font-size="11" font-weight="700">6 / 7 days</text>
 
   <text x="626" y="318" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">WORKSPACE</text>
   <text x="856" y="318" text-anchor="end" fill="#EAE3D2" class="mono" font-size="10.5">VS Code • Windows</text>
