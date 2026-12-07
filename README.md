@@ -116,7 +116,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DevP3try">
+  <a href="https://github.com/DevP3try/opencode-ollama-cluster">
     <img src="assets/card-ai-cluster.svg" width="49.3%" alt="Local AI Cluster" />
   </a>
   <a href="https://github.com/DevP3try">
