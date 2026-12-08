@@ -3,7 +3,7 @@
   <img src="assets/banner.svg" width="100%" alt="Anderson Petry Banner" />
 
   <!-- TODO: Substitua 'seu-usuario' pelo seu handle real do LinkedIn -->
-  <a href="https://www.linkedin.com/in/seu-usuario">
+<a href="https://www.linkedin.com/in/DevPetry">
     <img src="https://img.shields.io/badge/LinkedIn-181512?style=for-the-badge&logo=linkedin&logoColor=D4B974" alt="LinkedIn" />
   </a>
   <a href="https://leetcode.com/u/DevP3try/">
