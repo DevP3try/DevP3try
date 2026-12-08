@@ -181,8 +181,8 @@
 <!--START_SECTION:active_project-->
 
 <p align="center">
-  <a href="https://github.com/DevP3try/opencode-ollama-cluster">
-    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench: opencode-ollama-cluster" />
+  <a href="https://github.com/DevP3try/enigma_machine">
+    <img src="assets/active-workbench.svg" width="100%" alt="Active Workbench: enigma_machine" />
   </a>
 </p>
 

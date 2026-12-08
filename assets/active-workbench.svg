@@ -37,10 +37,10 @@
 
   <rect x="780" y="16" width="92" height="22" rx="6" fill="#181512" stroke="#D4B974" stroke-opacity="0.4"/>
   <circle cx="793" cy="27" r="3" fill="#D4B974"/>
-  <text x="803" y="31" fill="#EAE3D2" class="mono" font-size="11" font-weight="600">Shell</text>
+  <text x="803" y="31" fill="#EAE3D2" class="mono" font-size="11" font-weight="600">Python</text>
 
   <text x="28" y="68" fill="#D67A4B" class="mono" font-size="22" font-weight="700">❯</text>
-  <text x="48" y="68" fill="#EAE3D2" class="sans" font-size="24" font-weight="800" letter-spacing="-0.4">opencode-ollama-cluster</text>
+  <text x="48" y="68" fill="#EAE3D2" class="sans" font-size="24" font-weight="800" letter-spacing="-0.4">enigma_machine</text>
 
   <text x="842" y="64" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5" font-weight="700" letter-spacing="1.1">VIEW REPO</text>
   <g class="arrow-move" stroke="#D67A4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -48,17 +48,17 @@
     <polyline points="865 55 871 60 865 65"/>
   </g>
 
-  <text x="28" y="95" fill="#9E9585" class="sans" font-size="13">Reproducible blueprint and step-by-step guide for running a distributed self-hosted AI</text>
-  <text x="28" y="114" fill="#9E9585" class="sans" font-size="13">coding cluster with Ollama over LAN, OpenCode, custom skills, and cloud API fallbacks.</text>
+  <text x="28" y="95" fill="#9E9585" class="sans" font-size="13">Zero-dependency Python Enigma machine simulator supporting both the historical 26-letter</text>
+  <text x="28" y="114" fill="#9E9585" class="sans" font-size="13">Wehrmacht cipher and an extended 54-character Portuguese (BR-54) variant.</text>
 
   <!-- Barra do Último Commit -->
   <rect x="28" y="134" width="844" height="32" rx="6" fill="#181512" stroke="#221E19" stroke-width="1"/>
   <rect x="36" y="140" width="54" height="20" rx="4" fill="#221E19"/>
   <text x="63" y="153.5" text-anchor="middle" fill="#D4B974" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.6">COMMIT</text>
 
-  <text x="100" y="154" fill="#D67A4B" class="mono" font-size="11.5" font-weight="700">c62eeb2</text>
+  <text x="100" y="154" fill="#D67A4B" class="mono" font-size="11.5" font-weight="700">9bf758b</text>
   <text x="155" y="154" fill="#575046" class="mono" font-size="11.5">•</text>
-  <text x="167" y="154" fill="#EAE3D2" class="mono" font-size="11.5">docs: document custom project-readme and repo-audit skills</text>
+  <text x="167" y="154" fill="#EAE3D2" class="mono" font-size="11.5">Allow empty strings in Alphabet validation and add tests for…</text>
 
   <text x="860" y="154" text-anchor="end" fill="#8A8173" class="mono" font-size="11">Dec 07, 2026</text>
 
