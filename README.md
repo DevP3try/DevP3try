@@ -144,18 +144,7 @@
   </h4>
   
 
-<!--START_SECTION:waka_all_time-->
 
-  <h3>
-    <kbd>Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>██████████████░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;38.55%&nbsp;•&nbsp;56&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>Web&nbsp;Stacks&nbsp;&nbsp;&nbsp;</kbd> <code>██████████████░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;37.87%&nbsp;•&nbsp;55&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>C#&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;14.81%&nbsp;•&nbsp;22&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>Java&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;8.78%&nbsp;•&nbsp;13&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code><br />
-    <kbd>SQL&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</kbd> <code>░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░</code> <code>&nbsp;&nbsp;0.00%&nbsp;•&nbsp;0&nbsp;mins&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>
-  </h3>
-
-<!--END_SECTION:waka_all_time-->
 <p>
   <p>
     <a href="https://skillicons.dev">
