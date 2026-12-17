@@ -1,74 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" role="img" aria-label="03 Enigma Machine project card">
+<svg width="100%" viewBox="0 0 440 265" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="en-glow-tl" cx="18%" cy="14%" r="72%">
-      <stop offset="0%" stop-color="#4a3319" stop-opacity="0.72" />
-      <stop offset="48%" stop-color="#1b1510" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#0e1014" stop-opacity="0" />
+    <radialGradient id="glow2" cx="88%" cy="18%" r="58%">
+      <stop offset="0%" stop-color="#D4B974" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#D67A4B" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#12100E" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="en-glow-tr" cx="86%" cy="22%" r="36%">
-      <stop offset="0%" stop-color="#9dc97a" stop-opacity="0.11" />
-      <stop offset="100%" stop-color="#0e1014" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="en-corner-tl" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f2d27b" stop-opacity="0.95" />
-      <stop offset="65%" stop-color="#cfa858" stop-opacity="0.55" />
-      <stop offset="100%" stop-color="#cfa858" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="en-corner-br" x1="100%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#e58644" stop-opacity="0.95" />
-      <stop offset="65%" stop-color="#c96f32" stop-opacity="0.5" />
-      <stop offset="100%" stop-color="#c96f32" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="en-icon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#dfd078" />
-      <stop offset="100%" stop-color="#8ec585" />
-    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .float-icon { animation: floatY 3.2s ease-in-out infinite; }
+      .slide-arrow { animation: arrowMove 1.8s ease-in-out infinite; }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      @keyframes arrowMove { 0%, 100% { transform: translateX(0px); opacity: 0.85; } 50% { transform: translateX(6px); opacity: 1; } }
+    </style>
   </defs>
 
-  
-  <rect x="1" y="1" width="438" height="238" rx="16" fill="#0f1115" stroke="#2d3138" stroke-width="1.2" />
-  <rect x="1" y="1" width="438" height="238" rx="16" fill="url(#en-glow-tl)" />
-  <rect x="1" y="1" width="438" height="238" rx="16" fill="url(#en-glow-tr)" />
+  <rect x="1" y="1" width="438" height="263" rx="16" fill="#12100E" stroke="#26221D" stroke-width="1.2" />
+  <rect x="1" y="1" width="438" height="263" rx="16" fill="url(#glow2)" />
 
-  
-  <path d="M 1 78 L 1 17 A 16 16 0 0 1 17 1 L 210 1" fill="none" stroke="url(#en-corner-tl)" stroke-width="2" stroke-linecap="round" />
-  <path d="M 235 239 L 423 239 A 16 16 0 0 0 439 223 L 439 162" fill="none" stroke="url(#en-corner-br)" stroke-width="2" stroke-linecap="round" />
+  <path d="M 1 28 L 1 17 Q 1 1 17 1 L 160 1" stroke="#D4B974" stroke-width="2" stroke-linecap="round" />
+  <path d="M 265 264 L 423 264 Q 439 264 439 248 L 439 218" stroke="#D67A4B" stroke-width="2" stroke-linecap="round" />
 
-  
-  <g fill="none" stroke="url(#en-icon-grad)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="355" y="27" width="54" height="50" rx="6" fill="#a7cb7d" fill-opacity="0.05" />
+  <text x="26" y="34" fill="#8A8173" class="mono" font-size="11" font-weight="700" letter-spacing="1.3">
+    02 / CRYPTOGRAPHY &amp; LOGIC
+  </text>
+
+  <g class="float-icon" stroke="#D4B974" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="362" y="22" width="48" height="44" rx="6" fill="#181512" fill-opacity="0.75" />
     
-    <rect x="363" y="33" width="9" height="14" rx="2" />
-    <path d="M 365 37 L 370 37 M 365 40 L 370 40 M 365 43 L 370 43" stroke-opacity="0.65" stroke-width="1.2" />
-    <rect x="377.5" y="33" width="9" height="14" rx="2" />
-    <path d="M 379.5 37 L 384.5 37 M 379.5 40 L 384.5 40 M 379.5 43 L 384.5 43" stroke-opacity="0.65" stroke-width="1.2" />
-    <rect x="392" y="33" width="9" height="14" rx="2" />
-    <path d="M 394 37 L 399 37 M 394 40 L 399 40 M 394 43 L 399 43" stroke-opacity="0.65" stroke-width="1.2" />
+    <rect x="368" y="27" width="8.5" height="12" rx="1.8" />
+    <path d="M 370.5 31 H 374 M 370.5 35 H 374" stroke-width="1.1" stroke-opacity="0.65" />
+    <rect x="381.75" y="27" width="8.5" height="12" rx="1.8" />
+    <path d="M 384.25 31 H 387.75 M 384.25 35 H 387.75" stroke-width="1.1" stroke-opacity="0.65" />
+    <rect x="395.5" y="27" width="8.5" height="12" rx="1.8" />
+    <path d="M 398 31 H 401.5 M 398 35 H 401.5" stroke-width="1.1" stroke-opacity="0.65" />
     
-    <line x1="355" y1="51.5" x2="409" y2="51.5" stroke-opacity="0.45" stroke-width="1.2" />
+    <line x1="362" y1="43.5" x2="410" y2="43.5" stroke="#D4B974" stroke-opacity="0.35" stroke-width="1.1" />
     
-    <circle cx="365" cy="59" r="2" />
-    <circle cx="376.3" cy="59" r="2.2" fill="#e6b355" stroke="#e6b355" />
-    <circle cx="387.7" cy="59" r="2" />
-    <circle cx="399" cy="59" r="2" />
+    <circle cx="371" cy="50" r="2" stroke-width="1.3" />
+    <circle cx="381" cy="50" r="2.1" fill="#D67A4B" stroke="#D67A4B" stroke-width="1.2" />
+    <circle cx="391" cy="50" r="2" stroke-width="1.3" />
+    <circle cx="401" cy="50" r="2" stroke-width="1.3" />
     
-    <circle cx="370.5" cy="68.5" r="1.9" />
-    <circle cx="382" cy="68.5" r="1.9" />
-    <circle cx="393.5" cy="68.5" r="1.9" />
+    <circle cx="376" cy="57.5" r="1.7" stroke="#D67A4B" stroke-width="1.2" />
+    <circle cx="386" cy="57.5" r="1.7" stroke-width="1.2" />
+    <circle cx="396" cy="57.5" r="1.7" stroke="#D67A4B" stroke-width="1.2" />
+    <path d="M 376 59.2 Q 386 64.5 396 59.2" stroke="#D67A4B" stroke-width="1.2" />
   </g>
 
-  
-  <text x="28" y="40" fill="#a9a296" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.6">03 / CRYPTOGRAPHY &amp; LOGIC</text>
-  <text x="28" y="78" fill="#f5efe2" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="-0.4">Enigma Machine</text>
-  <text x="28" y="103" fill="#e6b355" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Historical rotor cipher simulator.</text>
-  <text x="28" y="128" fill="#a0a5ad" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Software simulation of rotating cipher wheels,</text>
-  <text x="28" y="146" fill="#a0a5ad" font-family="&#39;Segoe UI&#39;, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">character substitution, and encoding logic.</text>
+  <text x="26" y="84" fill="#EAE3D2" class="sans" font-size="29" font-weight="800" letter-spacing="-0.5">
+    Enigma Machine
+  </text>
 
-  
-  <text x="28" y="177" fill="#eae4d8" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="11.2" font-weight="700">Python · Cryptography · Algorithms · CLI</text>
+  <text x="26" y="110" fill="#D4B974" class="sans" font-size="14" font-weight="600">
+    Historical rotor cipher simulator.
+  </text>
 
-  
-  <line x1="28" y1="196" x2="412" y2="196" stroke="#ffffff" stroke-opacity="0.07" stroke-width="1" />
-  <text x="28" y="218" fill="#8f8a80" font-family="&#39;SFMono-Regular&#39;, Consolas, &#39;Liberation Mono&#39;, Menlo, monospace" font-size="10.2" font-weight="600" letter-spacing="1.8">VIEW PROJECT</text>
-  <path d="M 378 214 L 410 214 M 404 208 L 410 214 L 404 220" fill="none" stroke="#e08245" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="26" y="138" fill="#9E9585" class="sans" font-size="13">
+    Python simulation of rotating cipher wheels,
+  </text>
+  <text x="26" y="157" fill="#9E9585" class="sans" font-size="13">
+    rings, reflector logic, and plugboard wiring.
+  </text>
+
+  <line x1="26" y1="180" x2="414" y2="180" stroke="#26221D" stroke-width="1" />
+
+  <text x="26" y="205" fill="#EAE3D2" class="mono" font-size="12" font-weight="600">
+    Python <tspan fill="#D4B974">·</tspan> Cryptography <tspan fill="#D4B974">·</tspan> Algorithms <tspan fill="#D4B974">·</tspan> CLI
+  </text>
+
+  <text x="26" y="241" fill="#8A8173" class="mono" font-size="11" font-weight="700" letter-spacing="1.2">
+    VIEW PROJECT
+  </text>
+  <g class="slide-arrow" stroke="#D67A4B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="380" y1="237" x2="410" y2="237" />
+    <polyline points="403 231 410 237 403 243" />
+  </g>
 </svg>
