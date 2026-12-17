@@ -119,7 +119,7 @@
   <a href="https://github.com/DevP3try/opencode-ollama-cluster">
     <img src="assets/card-ai-cluster.svg" width="49.3%" alt="Local AI Cluster" />
   </a>
-  <a href="https://github.com/DevP3try">
+  <a href="https://github.com/DevP3try/enigma_machine">
     <img src="assets/card-sql-dao.svg" width="49.3%" alt="SQL & DAO Core" />
   </a>
 </p>
