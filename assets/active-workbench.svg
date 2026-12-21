@@ -72,40 +72,40 @@
 
   <rect x="556" y="197" width="174" height="22" rx="6" fill="#181512" stroke="#26221D"/>
   <text x="643" y="211.5" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="10.5" font-weight="600">
-    7D TOTAL: <tspan fill="#D67A4B">30 mins</tspan>
+    7D TOTAL: <tspan fill="#D67A4B">2 hrs 4 mins</tspan>
   </text>
 
   <rect x="738" y="197" width="134" height="22" rx="6" fill="#181512" stroke="#26221D"/>
   <text x="805" y="211.5" text-anchor="middle" fill="#EAE3D2" class="mono" font-size="10.5" font-weight="600">
-    AVG: <tspan fill="#D4B974">15 mins</tspan>
+    AVG: <tspan fill="#D4B974">41 mins</tspan>
   </text>
 
   
-          <text x="28" y="244" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Other</text>
+          <text x="28" y="244" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">C#</text>
           <rect x="168" y="235" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="235" width="205.6" height="9" rx="4.5" fill="#D4B974"/>
-          <text x="425" y="244" fill="#D4B974" class="mono" font-size="11" font-weight="700">83.9%</text>
-          <text x="585" y="244" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">35 mins</text>
+          <rect x="168" y="235" width="180.9" height="9" rx="4.5" fill="#D4B974"/>
+          <text x="425" y="244" fill="#D4B974" class="mono" font-size="11" font-weight="700">73.8%</text>
+          <text x="585" y="244" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">1 hr 41 mins</text>
         
-          <text x="28" y="271" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">C#</text>
+          <text x="28" y="271" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Other</text>
           <rect x="168" y="262" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="262" width="39.4" height="9" rx="4.5" fill="#D67A4B"/>
-          <text x="425" y="271" fill="#D67A4B" class="mono" font-size="11" font-weight="700">16.1%</text>
-          <text x="585" y="271" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">6 mins</text>
+          <rect x="168" y="262" width="64.1" height="9" rx="4.5" fill="#D67A4B"/>
+          <text x="425" y="271" fill="#D67A4B" class="mono" font-size="11" font-weight="700">26.1%</text>
+          <text x="585" y="271" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">35 mins</text>
         
 
   <!-- Painel Resumo da Semana -->
   <rect x="610" y="230" width="262" height="106" rx="8" fill="#181512" stroke="#221E19" stroke-width="1"/>
 
   <text x="626" y="250" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">PEAK DAY</text>
-  <text x="856" y="250" text-anchor="end" fill="#D4B974" class="mono" font-size="10.5" font-weight="700">23 mins</text>
-  <text x="626" y="266" fill="#EAE3D2" class="mono" font-size="11">Dec 14, 2026</text>
+  <text x="856" y="250" text-anchor="end" fill="#D4B974" class="mono" font-size="10.5" font-weight="700">1 hr 34 mins</text>
+  <text x="626" y="266" fill="#EAE3D2" class="mono" font-size="11">Dec 20, 2026</text>
 
   <line x1="626" y1="277" x2="856" y2="277" stroke="#221E19" stroke-width="1"/>
 
   <text x="626" y="296" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">ACTIVE DAYS</text>
-  <text x="856" y="296" text-anchor="end" fill="#6BB37B" class="mono" font-size="11" font-weight="700">2 / 7 days</text>
+  <text x="856" y="296" text-anchor="end" fill="#6BB37B" class="mono" font-size="11" font-weight="700">3 / 7 days</text>
 
   <text x="626" y="318" fill="#8A8173" class="mono" font-size="10" font-weight="700" letter-spacing="0.8">WORKSPACE</text>
-  <text x="856" y="318" text-anchor="end" fill="#EAE3D2" class="mono" font-size="10.5">Chrome • Windows</text>
+  <text x="856" y="318" text-anchor="end" fill="#EAE3D2" class="mono" font-size="10.5">VS Code • Windows</text>
 </svg>
