@@ -83,27 +83,21 @@
   
           <text x="28" y="244" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">C#</text>
           <rect x="168" y="235" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="235" width="179.5" height="9" rx="4.5" fill="#D4B974"/>
-          <text x="425" y="244" fill="#D4B974" class="mono" font-size="11" font-weight="700">73.3%</text>
+          <rect x="168" y="235" width="195.4" height="9" rx="4.5" fill="#D4B974"/>
+          <text x="425" y="244" fill="#D4B974" class="mono" font-size="11" font-weight="700">79.8%</text>
           <text x="585" y="244" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">1 hr 49 mins</text>
         
           <text x="28" y="271" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Markdown</text>
           <rect x="168" y="262" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="262" width="45.5" height="9" rx="4.5" fill="#D67A4B"/>
-          <text x="425" y="271" fill="#D67A4B" class="mono" font-size="11" font-weight="700">18.6%</text>
+          <rect x="168" y="262" width="49.6" height="9" rx="4.5" fill="#D67A4B"/>
+          <text x="425" y="271" fill="#D67A4B" class="mono" font-size="11" font-weight="700">20.2%</text>
           <text x="585" y="271" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">27 mins</text>
         
-          <text x="28" y="298" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Other</text>
+          <text x="28" y="298" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Unity3D Asset</text>
           <rect x="168" y="289" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="289" width="20.0" height="9" rx="4.5" fill="#6BB37B"/>
-          <text x="425" y="298" fill="#6BB37B" class="mono" font-size="11" font-weight="700">8.2%</text>
-          <text x="585" y="298" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">12 mins</text>
-        
-          <text x="28" y="325" fill="#EAE3D2" class="mono" font-size="11.5" font-weight="700">Unity3D Asset</text>
-          <rect x="168" y="316" width="245" height="9" rx="4.5" fill="#1C1915"/>
-          <rect x="168" y="316" width="4" height="9" rx="4.5" fill="#9B8FB2"/>
-          <text x="425" y="325" fill="#9B8FB2" class="mono" font-size="11" font-weight="700">0.0%</text>
-          <text x="585" y="325" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">0 secs</text>
+          <rect x="168" y="289" width="4" height="9" rx="4.5" fill="#6BB37B"/>
+          <text x="425" y="298" fill="#6BB37B" class="mono" font-size="11" font-weight="700">0.0%</text>
+          <text x="585" y="298" text-anchor="end" fill="#8A8173" class="mono" font-size="10.5">0 secs</text>
         
 
   <!-- Painel Resumo da Semana -->
